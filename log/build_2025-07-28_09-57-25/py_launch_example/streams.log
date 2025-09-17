@@ -1,0 +1,35 @@
+[0.841s] Invoking command in '/home/amir/ros2_ws/src/launch/py_launch_example': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/amir/ros2_ws/build/py_launch_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/amir/ros2_ws/install/py_launch_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/py_launch_example build --build-base /home/amir/ros2_ws/build/py_launch_example/build install --record /home/amir/ros2_ws/build/py_launch_example/install.log --single-version-externally-managed install_data
+[0.977s] running egg_info
+[0.978s] creating ../../../build/py_launch_example/py_launch_example.egg-info
+[0.978s] writing ../../../build/py_launch_example/py_launch_example.egg-info/PKG-INFO
+[0.978s] writing dependency_links to ../../../build/py_launch_example/py_launch_example.egg-info/dependency_links.txt
+[0.978s] writing entry points to ../../../build/py_launch_example/py_launch_example.egg-info/entry_points.txt
+[0.978s] writing requirements to ../../../build/py_launch_example/py_launch_example.egg-info/requires.txt
+[0.978s] writing top-level names to ../../../build/py_launch_example/py_launch_example.egg-info/top_level.txt
+[0.978s] writing manifest file '../../../build/py_launch_example/py_launch_example.egg-info/SOURCES.txt'
+[0.979s] reading manifest file '../../../build/py_launch_example/py_launch_example.egg-info/SOURCES.txt'
+[0.979s] adding license file 'LICENSE'
+[0.979s] writing manifest file '../../../build/py_launch_example/py_launch_example.egg-info/SOURCES.txt'
+[0.980s] running build
+[0.980s] running build_py
+[0.980s] creating /home/amir/ros2_ws/build/py_launch_example/build
+[0.980s] creating /home/amir/ros2_ws/build/py_launch_example/build/lib
+[0.980s] creating /home/amir/ros2_ws/build/py_launch_example/build/lib/py_launch_example
+[0.980s] copying py_launch_example/__init__.py -> /home/amir/ros2_ws/build/py_launch_example/build/lib/py_launch_example
+[0.981s] running install
+[0.981s] running install_lib
+[0.981s] creating /home/amir/ros2_ws/install/py_launch_example/lib/python3.10/site-packages/py_launch_example
+[0.981s] copying /home/amir/ros2_ws/build/py_launch_example/build/lib/py_launch_example/__init__.py -> /home/amir/ros2_ws/install/py_launch_example/lib/python3.10/site-packages/py_launch_example
+[0.981s] byte-compiling /home/amir/ros2_ws/install/py_launch_example/lib/python3.10/site-packages/py_launch_example/__init__.py to __init__.cpython-310.pyc
+[0.982s] running install_data
+[0.982s] creating /home/amir/ros2_ws/install/py_launch_example/share/ament_index
+[0.982s] creating /home/amir/ros2_ws/install/py_launch_example/share/ament_index/resource_index
+[0.982s] creating /home/amir/ros2_ws/install/py_launch_example/share/ament_index/resource_index/packages
+[0.982s] copying resource/py_launch_example -> /home/amir/ros2_ws/install/py_launch_example/share/ament_index/resource_index/packages
+[0.982s] copying package.xml -> /home/amir/ros2_ws/install/py_launch_example/share/py_launch_example
+[0.982s] creating /home/amir/ros2_ws/install/py_launch_example/share/py_launch_example/launch
+[0.982s] running install_egg_info
+[0.983s] Copying ../../../build/py_launch_example/py_launch_example.egg-info to /home/amir/ros2_ws/install/py_launch_example/lib/python3.10/site-packages/py_launch_example-0.0.0-py3.10.egg-info
+[0.983s] running install_scripts
+[0.997s] writing list of installed files to '/home/amir/ros2_ws/build/py_launch_example/install.log'
+[1.017s] Invoked command in '/home/amir/ros2_ws/src/launch/py_launch_example' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/amir/ros2_ws/build/py_launch_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/amir/ros2_ws/install/py_launch_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/py_launch_example build --build-base /home/amir/ros2_ws/build/py_launch_example/build install --record /home/amir/ros2_ws/build/py_launch_example/install.log --single-version-externally-managed install_data

@@ -1,0 +1,24 @@
+[0.701s] Invoking command in '/home/amir/ros2_ws/build/python_parameters': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/amir/ros2_ws/build/python_parameters/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/amir/ros2_ws/install/python_parameters/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/amir/ros2_ws/build/python_parameters/build --no-deps symlink_data
+[0.850s] running develop
+[0.931s] running egg_info
+[0.932s] creating python_parameters.egg-info
+[0.932s] writing python_parameters.egg-info/PKG-INFO
+[0.932s] writing dependency_links to python_parameters.egg-info/dependency_links.txt
+[0.932s] writing entry points to python_parameters.egg-info/entry_points.txt
+[0.932s] writing requirements to python_parameters.egg-info/requires.txt
+[0.932s] writing top-level names to python_parameters.egg-info/top_level.txt
+[0.932s] writing manifest file 'python_parameters.egg-info/SOURCES.txt'
+[0.932s] reading manifest file 'python_parameters.egg-info/SOURCES.txt'
+[0.933s] writing manifest file 'python_parameters.egg-info/SOURCES.txt'
+[0.934s] running build_ext
+[0.934s] Creating /home/amir/ros2_ws/install/python_parameters/lib/python3.10/site-packages/python-parameters.egg-link (link to .)
+[0.934s] Installing minimal_param_node script to /home/amir/ros2_ws/install/python_parameters/lib/python_parameters
+[0.934s] 
+[0.934s] Installed /home/amir/ros2_ws/build/python_parameters
+[0.934s] running symlink_data
+[0.934s] creating /home/amir/ros2_ws/install/python_parameters/share/ament_index
+[0.934s] creating /home/amir/ros2_ws/install/python_parameters/share/ament_index/resource_index
+[0.934s] creating /home/amir/ros2_ws/install/python_parameters/share/ament_index/resource_index/packages
+[0.934s] symbolically linking /home/amir/ros2_ws/build/python_parameters/resource/python_parameters -> /home/amir/ros2_ws/install/python_parameters/share/ament_index/resource_index/packages
+[0.934s] symbolically linking /home/amir/ros2_ws/build/python_parameters/package.xml -> /home/amir/ros2_ws/install/python_parameters/share/python_parameters
+[0.961s] Invoked command in '/home/amir/ros2_ws/build/python_parameters' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/amir/ros2_ws/build/python_parameters/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/amir/ros2_ws/install/python_parameters/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/amir/ros2_ws/build/python_parameters/build --no-deps symlink_data

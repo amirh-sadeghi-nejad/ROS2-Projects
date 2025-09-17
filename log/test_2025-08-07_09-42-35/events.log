@@ -1,0 +1,506 @@
+[0.000000] (-) TimerEvent: {}
+[0.000594] (action_tutorials_interfaces) JobQueued: {'identifier': 'action_tutorials_interfaces', 'dependencies': OrderedDict([('action_tutorials_interfaces', '/home/amir/ros2_ws/install/action_tutorials_interfaces')])}
+[0.000670] (launch_tutorial) JobQueued: {'identifier': 'launch_tutorial', 'dependencies': OrderedDict([('launch_tutorial', '/home/amir/ros2_ws/install/launch_tutorial')])}
+[0.000704] (learning_tf2_py) JobQueued: {'identifier': 'learning_tf2_py', 'dependencies': OrderedDict([('learning_tf2_py', '/home/amir/ros2_ws/install/learning_tf2_py')])}
+[0.000727] (py_launch_example) JobQueued: {'identifier': 'py_launch_example', 'dependencies': OrderedDict([('py_launch_example', '/home/amir/ros2_ws/install/py_launch_example')])}
+[0.000749] (py_pubsub) JobQueued: {'identifier': 'py_pubsub', 'dependencies': OrderedDict([('py_pubsub', '/home/amir/ros2_ws/install/py_pubsub')])}
+[0.000819] (py_srvcli) JobQueued: {'identifier': 'py_srvcli', 'dependencies': OrderedDict([('py_srvcli', '/home/amir/ros2_ws/install/py_srvcli')])}
+[0.000841] (python_parameters) JobQueued: {'identifier': 'python_parameters', 'dependencies': OrderedDict([('python_parameters', '/home/amir/ros2_ws/install/python_parameters')])}
+[0.000864] (action_tutorials_interfaces) JobStarted: {'identifier': 'action_tutorials_interfaces'}
+[0.004297] (launch_tutorial) JobStarted: {'identifier': 'launch_tutorial'}
+[0.006522] (learning_tf2_py) JobStarted: {'identifier': 'learning_tf2_py'}
+[0.008759] (py_launch_example) JobStarted: {'identifier': 'py_launch_example'}
+[0.011063] (py_pubsub) JobStarted: {'identifier': 'py_pubsub'}
+[0.012912] (py_srvcli) JobStarted: {'identifier': 'py_srvcli'}
+[0.014687] (python_parameters) JobStarted: {'identifier': 'python_parameters'}
+[0.099941] (-) TimerEvent: {}
+[0.163625] (launch_tutorial) Command: {'cmd': ['/usr/bin/python3', '-m', 'pytest'], 'cwd': '/home/amir/ros2_ws/src/launch_tutorial', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'CONDA_PROMPT_MODIFIER': '(base)', 'HTTPS_PROXY': 'http://127.0.0.1:12334/', 'no_proxy': 'localhost,127.0.0.0/8,::1', 'USER': 'amir', 'LC_TIME': 'az_IR', 'all_proxy': 'socks://127.0.0.1:12334/', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'CONDA_BACKUP_QT_XCB_GL_INTEGRATION': '', 'HOME': '/home/amir', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/amir', 'DESKTOP_SESSION': 'ubuntu', 'NO_PROXY': 'localhost,127.0.0.0/8,::1', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'az_IR', 'SYSTEMD_EXEC_PID': '1968', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'https_proxy': 'http://127.0.0.1:12334/', 'ROS_DISTRO': 'humble', 'LOGNAME': 'amir', 'ALL_PROXY': 'socks://127.0.0.1:12334/', 'http_proxy': 'http://127.0.0.1:12334/', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'amir', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/amir/anaconda3/bin:/home/amir/anaconda3/condabin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/amir:@/tmp/.ICE-unix/1942,unix/amir:/tmp/.ICE-unix/1942', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'az_IR', 'ftp_proxy': 'http://127.0.0.1:12334/', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/b64bf932_87c0_4104_871a_471c5be64554', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'az_IR', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.KHL2A3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'QT_XCB_GL_INTEGRATION': 'none', 'GNOME_TERMINAL_SERVICE': ':1.154', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/amir/anaconda3/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/amir/ros2_ws/install/launch_tutorial:/opt/ros/humble', 'CONDA_PYTHON_EXE': '/home/amir/anaconda3/bin/python', 'SHELL': '/bin/bash', 'LC_NAME': 'az_IR', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'LC_MEASUREMENT': 'az_IR', 'LC_IDENTIFICATION': 'az_IR', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/amir/ros2_ws/build/launch_tutorial', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/amir/anaconda3/bin/conda', 'FTP_PROXY': 'http://127.0.0.1:12334/', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/amir/ros2_ws/install/launch_tutorial/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'HTTP_PROXY': 'http://127.0.0.1:12334/', 'LC_NUMERIC': 'az_IR', 'CONDA_PREFIX': '/home/amir/anaconda3', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'LC_PAPER': 'az_IR', 'COLCON': '1', 'VTE_VERSION': '6800', 'PYTHONDONTWRITEBYTECODE': '1', 'PYTEST_ADDOPTS': '--tb=short --junit-xml=/home/amir/ros2_ws/build/launch_tutorial/pytest.xml --junit-prefix=launch_tutorial -o cache_dir=/home/amir/ros2_ws/build/launch_tutorial/.pytest_cache'}, 'shell': False}
+[0.200083] (-) TimerEvent: {}
+[0.300309] (-) TimerEvent: {}
+[0.311578] (learning_tf2_py) Command: {'cmd': ['/usr/bin/python3', '-m', 'pytest'], 'cwd': '/home/amir/ros2_ws/src/learning_tf2_py', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'CONDA_PROMPT_MODIFIER': '(base)', 'HTTPS_PROXY': 'http://127.0.0.1:12334/', 'no_proxy': 'localhost,127.0.0.0/8,::1', 'USER': 'amir', 'LC_TIME': 'az_IR', 'all_proxy': 'socks://127.0.0.1:12334/', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'CONDA_BACKUP_QT_XCB_GL_INTEGRATION': '', 'HOME': '/home/amir', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/amir', 'DESKTOP_SESSION': 'ubuntu', 'NO_PROXY': 'localhost,127.0.0.0/8,::1', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'az_IR', 'SYSTEMD_EXEC_PID': '1968', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'https_proxy': 'http://127.0.0.1:12334/', 'ROS_DISTRO': 'humble', 'LOGNAME': 'amir', 'ALL_PROXY': 'socks://127.0.0.1:12334/', 'http_proxy': 'http://127.0.0.1:12334/', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'amir', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/amir/anaconda3/bin:/home/amir/anaconda3/condabin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/amir:@/tmp/.ICE-unix/1942,unix/amir:/tmp/.ICE-unix/1942', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'az_IR', 'ftp_proxy': 'http://127.0.0.1:12334/', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/b64bf932_87c0_4104_871a_471c5be64554', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'az_IR', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.KHL2A3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'QT_XCB_GL_INTEGRATION': 'none', 'GNOME_TERMINAL_SERVICE': ':1.154', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/amir/anaconda3/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/amir/ros2_ws/install/learning_tf2_py:/opt/ros/humble', 'CONDA_PYTHON_EXE': '/home/amir/anaconda3/bin/python', 'SHELL': '/bin/bash', 'LC_NAME': 'az_IR', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'LC_MEASUREMENT': 'az_IR', 'LC_IDENTIFICATION': 'az_IR', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/amir/ros2_ws/build/learning_tf2_py', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/amir/anaconda3/bin/conda', 'FTP_PROXY': 'http://127.0.0.1:12334/', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/amir/ros2_ws/install/learning_tf2_py/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'HTTP_PROXY': 'http://127.0.0.1:12334/', 'LC_NUMERIC': 'az_IR', 'CONDA_PREFIX': '/home/amir/anaconda3', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'LC_PAPER': 'az_IR', 'COLCON': '1', 'VTE_VERSION': '6800', 'PYTHONDONTWRITEBYTECODE': '1', 'PYTEST_ADDOPTS': '--tb=short --junit-xml=/home/amir/ros2_ws/build/learning_tf2_py/pytest.xml --junit-prefix=learning_tf2_py -o cache_dir=/home/amir/ros2_ws/build/learning_tf2_py/.pytest_cache'}, 'shell': False}
+[0.400472] (-) TimerEvent: {}
+[0.470918] (py_launch_example) Command: {'cmd': ['/usr/bin/python3', '-m', 'pytest'], 'cwd': '/home/amir/ros2_ws/src/py_launch_example', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'CONDA_PROMPT_MODIFIER': '(base)', 'HTTPS_PROXY': 'http://127.0.0.1:12334/', 'no_proxy': 'localhost,127.0.0.0/8,::1', 'USER': 'amir', 'LC_TIME': 'az_IR', 'all_proxy': 'socks://127.0.0.1:12334/', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'CONDA_BACKUP_QT_XCB_GL_INTEGRATION': '', 'HOME': '/home/amir', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/amir', 'DESKTOP_SESSION': 'ubuntu', 'NO_PROXY': 'localhost,127.0.0.0/8,::1', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'az_IR', 'SYSTEMD_EXEC_PID': '1968', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'https_proxy': 'http://127.0.0.1:12334/', 'ROS_DISTRO': 'humble', 'LOGNAME': 'amir', 'ALL_PROXY': 'socks://127.0.0.1:12334/', 'http_proxy': 'http://127.0.0.1:12334/', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'amir', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/amir/anaconda3/bin:/home/amir/anaconda3/condabin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/amir:@/tmp/.ICE-unix/1942,unix/amir:/tmp/.ICE-unix/1942', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'az_IR', 'ftp_proxy': 'http://127.0.0.1:12334/', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/b64bf932_87c0_4104_871a_471c5be64554', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'az_IR', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.KHL2A3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'QT_XCB_GL_INTEGRATION': 'none', 'GNOME_TERMINAL_SERVICE': ':1.154', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/amir/anaconda3/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/amir/ros2_ws/install/py_launch_example:/opt/ros/humble', 'CONDA_PYTHON_EXE': '/home/amir/anaconda3/bin/python', 'SHELL': '/bin/bash', 'LC_NAME': 'az_IR', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'LC_MEASUREMENT': 'az_IR', 'LC_IDENTIFICATION': 'az_IR', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/amir/ros2_ws/build/py_launch_example', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/amir/anaconda3/bin/conda', 'FTP_PROXY': 'http://127.0.0.1:12334/', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/amir/ros2_ws/install/py_launch_example/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'HTTP_PROXY': 'http://127.0.0.1:12334/', 'LC_NUMERIC': 'az_IR', 'CONDA_PREFIX': '/home/amir/anaconda3', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'LC_PAPER': 'az_IR', 'COLCON': '1', 'VTE_VERSION': '6800', 'PYTHONDONTWRITEBYTECODE': '1', 'PYTEST_ADDOPTS': '--tb=short --junit-xml=/home/amir/ros2_ws/build/py_launch_example/pytest.xml --junit-prefix=py_launch_example -o cache_dir=/home/amir/ros2_ws/build/py_launch_example/.pytest_cache'}, 'shell': False}
+[0.500582] (-) TimerEvent: {}
+[0.600834] (-) TimerEvent: {}
+[0.620809] (py_pubsub) Command: {'cmd': ['/usr/bin/python3', '-m', 'pytest'], 'cwd': '/home/amir/ros2_ws/src/py_pubsub', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'CONDA_PROMPT_MODIFIER': '(base)', 'HTTPS_PROXY': 'http://127.0.0.1:12334/', 'no_proxy': 'localhost,127.0.0.0/8,::1', 'USER': 'amir', 'LC_TIME': 'az_IR', 'all_proxy': 'socks://127.0.0.1:12334/', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'CONDA_BACKUP_QT_XCB_GL_INTEGRATION': '', 'HOME': '/home/amir', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/amir', 'DESKTOP_SESSION': 'ubuntu', 'NO_PROXY': 'localhost,127.0.0.0/8,::1', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'az_IR', 'SYSTEMD_EXEC_PID': '1968', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'https_proxy': 'http://127.0.0.1:12334/', 'ROS_DISTRO': 'humble', 'LOGNAME': 'amir', 'ALL_PROXY': 'socks://127.0.0.1:12334/', 'http_proxy': 'http://127.0.0.1:12334/', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'amir', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/amir/anaconda3/bin:/home/amir/anaconda3/condabin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/amir:@/tmp/.ICE-unix/1942,unix/amir:/tmp/.ICE-unix/1942', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'az_IR', 'ftp_proxy': 'http://127.0.0.1:12334/', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/b64bf932_87c0_4104_871a_471c5be64554', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'az_IR', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.KHL2A3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'QT_XCB_GL_INTEGRATION': 'none', 'GNOME_TERMINAL_SERVICE': ':1.154', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/amir/anaconda3/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/amir/ros2_ws/install/py_pubsub:/opt/ros/humble', 'CONDA_PYTHON_EXE': '/home/amir/anaconda3/bin/python', 'SHELL': '/bin/bash', 'LC_NAME': 'az_IR', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'LC_MEASUREMENT': 'az_IR', 'LC_IDENTIFICATION': 'az_IR', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/amir/ros2_ws/build/py_pubsub', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/amir/anaconda3/bin/conda', 'FTP_PROXY': 'http://127.0.0.1:12334/', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/amir/ros2_ws/install/py_pubsub/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'HTTP_PROXY': 'http://127.0.0.1:12334/', 'LC_NUMERIC': 'az_IR', 'CONDA_PREFIX': '/home/amir/anaconda3', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'LC_PAPER': 'az_IR', 'COLCON': '1', 'VTE_VERSION': '6800', 'PYTHONDONTWRITEBYTECODE': '1', 'PYTEST_ADDOPTS': '--tb=short --junit-xml=/home/amir/ros2_ws/build/py_pubsub/pytest.xml --junit-prefix=py_pubsub -o cache_dir=/home/amir/ros2_ws/build/py_pubsub/.pytest_cache'}, 'shell': False}
+[0.701024] (-) TimerEvent: {}
+[0.771065] (py_srvcli) Command: {'cmd': ['/usr/bin/python3', '-m', 'pytest'], 'cwd': '/home/amir/ros2_ws/src/py_srvcli', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'CONDA_PROMPT_MODIFIER': '(base)', 'HTTPS_PROXY': 'http://127.0.0.1:12334/', 'no_proxy': 'localhost,127.0.0.0/8,::1', 'USER': 'amir', 'LC_TIME': 'az_IR', 'all_proxy': 'socks://127.0.0.1:12334/', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'CONDA_BACKUP_QT_XCB_GL_INTEGRATION': '', 'HOME': '/home/amir', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/amir', 'DESKTOP_SESSION': 'ubuntu', 'NO_PROXY': 'localhost,127.0.0.0/8,::1', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'az_IR', 'SYSTEMD_EXEC_PID': '1968', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'https_proxy': 'http://127.0.0.1:12334/', 'ROS_DISTRO': 'humble', 'LOGNAME': 'amir', 'ALL_PROXY': 'socks://127.0.0.1:12334/', 'http_proxy': 'http://127.0.0.1:12334/', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'amir', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/amir/anaconda3/bin:/home/amir/anaconda3/condabin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/amir:@/tmp/.ICE-unix/1942,unix/amir:/tmp/.ICE-unix/1942', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'az_IR', 'ftp_proxy': 'http://127.0.0.1:12334/', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/b64bf932_87c0_4104_871a_471c5be64554', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'az_IR', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.KHL2A3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'QT_XCB_GL_INTEGRATION': 'none', 'GNOME_TERMINAL_SERVICE': ':1.154', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/amir/anaconda3/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/amir/ros2_ws/install/py_srvcli:/opt/ros/humble', 'CONDA_PYTHON_EXE': '/home/amir/anaconda3/bin/python', 'SHELL': '/bin/bash', 'LC_NAME': 'az_IR', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'LC_MEASUREMENT': 'az_IR', 'LC_IDENTIFICATION': 'az_IR', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/amir/ros2_ws/build/py_srvcli', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/amir/anaconda3/bin/conda', 'FTP_PROXY': 'http://127.0.0.1:12334/', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/amir/ros2_ws/install/py_srvcli/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'HTTP_PROXY': 'http://127.0.0.1:12334/', 'LC_NUMERIC': 'az_IR', 'CONDA_PREFIX': '/home/amir/anaconda3', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'LC_PAPER': 'az_IR', 'COLCON': '1', 'VTE_VERSION': '6800', 'PYTHONDONTWRITEBYTECODE': '1', 'PYTEST_ADDOPTS': '--tb=short --junit-xml=/home/amir/ros2_ws/build/py_srvcli/pytest.xml --junit-prefix=py_srvcli -o cache_dir=/home/amir/ros2_ws/build/py_srvcli/.pytest_cache'}, 'shell': False}
+[0.773207] (launch_tutorial) StderrLine: {'line': b'\x1b[33m=============================== warnings summary ===============================\x1b[0m\n'}
+[0.773575] (launch_tutorial) StderrLine: {'line': b'test/test_flake8.py::test_flake8\n'}
+[0.773616] (launch_tutorial) StderrLine: {'line': b'test/test_flake8.py::test_flake8\n'}
+[0.773649] (launch_tutorial) StderrLine: {'line': b'  Warning: SelectableGroups dict interface is deprecated. Use select.\n'}
+[0.773680] (launch_tutorial) StderrLine: {'line': b'\n'}
+[0.773710] (launch_tutorial) StderrLine: {'line': b'-- Docs: https://docs.pytest.org/en/stable/warnings.html\n'}
+[0.773786] (launch_tutorial) StdoutLine: {'line': b'\x1b[1m============================= test session starts ==============================\x1b[0m\n'}
+[0.774026] (launch_tutorial) StdoutLine: {'line': b'platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0\n'}
+[0.774065] (launch_tutorial) StdoutLine: {'line': b'cachedir: /home/amir/ros2_ws/build/launch_tutorial/.pytest_cache\n'}
+[0.774095] (launch_tutorial) StdoutLine: {'line': b'rootdir: /home/amir/ros2_ws/src/launch_tutorial\n'}
+[0.774122] (launch_tutorial) StdoutLine: {'line': b'plugins: ament-lint-0.12.14, ament-copyright-0.12.14, ament-pep257-0.12.14, launch-testing-ros-0.19.10, launch-testing-1.0.10, ament-xmllint-0.12.14, ament-flake8-0.12.14, cov-3.0.0, colcon-core-0.20.0\n'}
+[0.774152] (launch_tutorial) StdoutLine: {'line': b'\x1b[1mcollecting ... \x1b[0m\x1b[1m\n'}
+[0.774180] (launch_tutorial) StdoutLine: {'line': b'collected 3 items                                                              \x1b[0m\n'}
+[0.774272] (launch_tutorial) StdoutLine: {'line': b'\n'}
+[0.774353] (launch_tutorial) StdoutLine: {'line': b'test/test_copyright.py \x1b[33ms\x1b[0m\x1b[32m                                                 [ 33%]\x1b[0m\n'}
+[0.774390] (launch_tutorial) StdoutLine: {'line': b'test/test_flake8.py \x1b[31mF\x1b[0m\x1b[31m                                                    [ 66%]\x1b[0m\n'}
+[0.774422] (launch_tutorial) StdoutLine: {'line': b'test/test_pep257.py \x1b[32m.\x1b[0m\x1b[31m                                                    [100%]\x1b[0m\n'}
+[0.774452] (launch_tutorial) StdoutLine: {'line': b'\n'}
+[0.774482] (launch_tutorial) StdoutLine: {'line': b'=================================== FAILURES ===================================\n'}
+[0.774511] (launch_tutorial) StdoutLine: {'line': b'\x1b[31m\x1b[1m_________________________________ test_flake8 __________________________________\x1b[0m\n'}
+[0.774540] (launch_tutorial) StdoutLine: {'line': b'\x1b[1m\x1b[31mtest/test_flake8.py\x1b[0m:23: in test_flake8\n'}
+[0.774569] (launch_tutorial) StdoutLine: {'line': b'    \x1b[94massert\x1b[39;49;00m rc == \x1b[94m0\x1b[39;49;00m, \\\n'}
+[0.774598] (launch_tutorial) StdoutLine: {'line': b'\x1b[1m\x1b[31mE   AssertionError: Found 5 code style errors / warnings:\x1b[0m\n'}
+[0.774627] (launch_tutorial) StdoutLine: {'line': b'\x1b[1m\x1b[31mE     ./launch/launch_turtlesim.launch.py:29:7: W292 no newline at end of file\x1b[0m\n'}
+[0.774658] (launch_tutorial) StdoutLine: {'line': b'\x1b[1m\x1b[31mE     ./launch/example_substitutions.launch.py:73:7: W292 no newline at end of file\x1b[0m\n'}
+[0.774687] (launch_tutorial) StdoutLine: {'line': b'\x1b[1m\x1b[31mE     ./launch/example_main.launch.py:25:7: W292 no newline at end of file\x1b[0m\n'}
+[0.774716] (launch_tutorial) StdoutLine: {'line': b'\x1b[1m\x1b[31mE     ./launch/turtlesim_world_1.launch.py:22:7: W292 no newline at end of file\x1b[0m\n'}
+[0.774744] (launch_tutorial) StdoutLine: {'line': b'\x1b[1m\x1b[31mE     ./launch/turtlesim_world_2.launch.py:18:7: W292 no newline at end of file\x1b[0m\n'}
+[0.774771] (launch_tutorial) StdoutLine: {'line': b'\x1b[1m\x1b[31mE   assert 1 == 0\x1b[0m\n'}
+[0.774800] (launch_tutorial) StdoutLine: {'line': b'----------------------------- Captured stdout call -----------------------------\n'}
+[0.774829] (launch_tutorial) StdoutLine: {'line': b'\n'}
+[0.774856] (launch_tutorial) StdoutLine: {'line': b'./launch/launch_turtlesim.launch.py:29:7: W292 no newline at end of file\n'}
+[0.774885] (launch_tutorial) StdoutLine: {'line': b'    ])      ^\n'}
+[0.774913] (launch_tutorial) StdoutLine: {'line': b'\n'}
+[0.774941] (launch_tutorial) StdoutLine: {'line': b'./launch/example_substitutions.launch.py:73:7: W292 no newline at end of file\n'}
+[0.775199] (launch_tutorial) StdoutLine: {'line': b'    ])      ^\n'}
+[0.775369] (launch_tutorial) StdoutLine: {'line': b'\n'}
+[0.775780] (launch_tutorial) StdoutLine: {'line': b'./launch/example_main.launch.py:25:7: W292 no newline at end of file\n'}
+[0.775843] (launch_tutorial) StdoutLine: {'line': b'    ])      ^\n'}
+[0.776069] (launch_tutorial) StdoutLine: {'line': b'\n'}
+[0.776103] (launch_tutorial) StdoutLine: {'line': b'./launch/turtlesim_world_1.launch.py:22:7: W292 no newline at end of file\n'}
+[0.776133] (launch_tutorial) StdoutLine: {'line': b'    ])      ^\n'}
+[0.776163] (launch_tutorial) StdoutLine: {'line': b'\n'}
+[0.776189] (launch_tutorial) StdoutLine: {'line': b'./launch/turtlesim_world_2.launch.py:18:7: W292 no newline at end of file\n'}
+[0.776216] (launch_tutorial) StdoutLine: {'line': b'    ])      ^\n'}
+[0.776243] (launch_tutorial) StdoutLine: {'line': b'\n'}
+[0.776275] (launch_tutorial) StdoutLine: {'line': b'5     W292 no newline at end of file\n'}
+[0.776303] (launch_tutorial) StdoutLine: {'line': b'\n'}
+[0.776331] (launch_tutorial) StdoutLine: {'line': b'10 files checked\n'}
+[0.776361] (launch_tutorial) StdoutLine: {'line': b'5 errors\n'}
+[0.776443] (launch_tutorial) StdoutLine: {'line': b'\n'}
+[0.776472] (launch_tutorial) StdoutLine: {'line': b"'W'-type errors: 5\n"}
+[0.776501] (launch_tutorial) StdoutLine: {'line': b'\n'}
+[0.776530] (launch_tutorial) StdoutLine: {'line': b'Checked files:\n'}
+[0.776559] (launch_tutorial) StdoutLine: {'line': b'\n'}
+[0.776587] (launch_tutorial) StdoutLine: {'line': b'* ./setup.py\n'}
+[0.776615] (launch_tutorial) StdoutLine: {'line': b'* ./test/test_copyright.py\n'}
+[0.776643] (launch_tutorial) StdoutLine: {'line': b'* ./test/test_flake8.py\n'}
+[0.776673] (launch_tutorial) StdoutLine: {'line': b'* ./test/test_pep257.py\n'}
+[0.776703] (launch_tutorial) StdoutLine: {'line': b'* ./launch_tutorial/__init__.py\n'}
+[0.776733] (launch_tutorial) StdoutLine: {'line': b'* ./launch/launch_turtlesim.launch.py\n'}
+[0.776761] (launch_tutorial) StdoutLine: {'line': b'* ./launch/example_substitutions.launch.py\n'}
+[0.776796] (launch_tutorial) StdoutLine: {'line': b'* ./launch/example_main.launch.py\n'}
+[0.776823] (launch_tutorial) StdoutLine: {'line': b'* ./launch/turtlesim_world_1.launch.py\n'}
+[0.776851] (launch_tutorial) StdoutLine: {'line': b'* ./launch/turtlesim_world_2.launch.py\n'}
+[0.776879] (launch_tutorial) StdoutLine: {'line': b'----------------------------- Captured stderr call -----------------------------\n'}
+[0.777109] (launch_tutorial) StdoutLine: {'line': b'option --max-complexity: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future\n'}
+[0.777146] (launch_tutorial) StdoutLine: {'line': b'--- generated xml file: /home/amir/ros2_ws/build/launch_tutorial/pytest.xml ----\n'}
+[0.777176] (launch_tutorial) StdoutLine: {'line': b'=========================== short test summary info ============================\n'}
+[0.777204] (launch_tutorial) StdoutLine: {'line': b'FAILED test/test_flake8.py::test_flake8 - AssertionError: Found 5 code style ...\n'}
+[0.777240] (launch_tutorial) StdoutLine: {'line': b'\x1b[31m============== \x1b[31m\x1b[1m1 failed\x1b[0m, \x1b[32m1 passed\x1b[0m, \x1b[33m1 skipped\x1b[0m, \x1b[33m2 warnings\x1b[0m\x1b[31m in 0.18s\x1b[0m\x1b[31m ==============\x1b[0m\n'}
+[0.777328] (learning_tf2_py) StdoutLine: {'line': b'\x1b[1m============================= test session starts ==============================\x1b[0m\n'}
+[0.777434] (learning_tf2_py) StdoutLine: {'line': b'platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0\n'}
+[0.777466] (learning_tf2_py) StdoutLine: {'line': b'cachedir: /home/amir/ros2_ws/build/learning_tf2_py/.pytest_cache\n'}
+[0.777496] (learning_tf2_py) StdoutLine: {'line': b'rootdir: /home/amir/ros2_ws/src/learning_tf2_py\n'}
+[0.777527] (learning_tf2_py) StdoutLine: {'line': b'plugins: ament-lint-0.12.14, ament-copyright-0.12.14, ament-pep257-0.12.14, launch-testing-ros-0.19.10, launch-testing-1.0.10, ament-xmllint-0.12.14, ament-flake8-0.12.14, cov-3.0.0, colcon-core-0.20.0\n'}
+[0.777558] (learning_tf2_py) StdoutLine: {'line': b'\x1b[1mcollecting ... \x1b[0m\x1b[1m\n'}
+[0.777587] (learning_tf2_py) StdoutLine: {'line': b'collected 3 items                                                              \x1b[0m\n'}
+[0.777617] (learning_tf2_py) StdoutLine: {'line': b'\n'}
+[0.777694] (learning_tf2_py) StdoutLine: {'line': b'test/test_copyright.py \x1b[33ms\x1b[0m\x1b[32m                                                 [ 33%]\x1b[0m\n'}
+[0.777729] (learning_tf2_py) StdoutLine: {'line': b'test/test_flake8.py \x1b[31mF\x1b[0m\x1b[31m                                                    [ 66%]\x1b[0m\n'}
+[0.777762] (learning_tf2_py) StdoutLine: {'line': b'test/test_pep257.py \x1b[32m.\x1b[0m\x1b[31m                                                    [100%]\x1b[0m\n'}
+[0.777882] (learning_tf2_py) StdoutLine: {'line': b'\n'}
+[0.778399] (learning_tf2_py) StdoutLine: {'line': b'=================================== FAILURES ===================================\n'}
+[0.778545] (learning_tf2_py) StdoutLine: {'line': b'\x1b[31m\x1b[1m_________________________________ test_flake8 __________________________________\x1b[0m\n'}
+[0.778619] (learning_tf2_py) StdoutLine: {'line': b'\x1b[1m\x1b[31mtest/test_flake8.py\x1b[0m:23: in test_flake8\n'}
+[0.778692] (learning_tf2_py) StdoutLine: {'line': b'    \x1b[94massert\x1b[39;49;00m rc == \x1b[94m0\x1b[39;49;00m, \\\n'}
+[0.778761] (learning_tf2_py) StdoutLine: {'line': b'\x1b[1m\x1b[31mE   AssertionError: Found 4 code style errors / warnings:\x1b[0m\n'}
+[0.778830] (learning_tf2_py) StdoutLine: {'line': b'\x1b[1m\x1b[31mE     ./setup.py:15:13: E131 continuation line unaligned for hanging indent\x1b[0m\n'}
+[0.778899] (learning_tf2_py) StdoutLine: {'line': b'\x1b[1m\x1b[31mE     ./learning_tf2_py/static_turtle_tf2_broadcaster.py:16:1: E303 too many blank lines (3)\x1b[0m\n'}
+[0.778974] (learning_tf2_py) StdoutLine: {'line': b'\x1b[1m\x1b[31mE     ./launch/turtle_tf2_fixed_frame_demo.launch.py:19:7: W292 no newline at end of file\x1b[0m\n'}
+[0.779251] (learning_tf2_py) StdoutLine: {'line': b'\x1b[1m\x1b[31mE     ./launch/turtle_tf2_demo.launch.py:43:7: W292 no newline at end of file\x1b[0m\n'}
+[0.779322] (learning_tf2_py) StdoutLine: {'line': b'\x1b[1m\x1b[31mE   assert 1 == 0\x1b[0m\n'}
+[0.779389] (learning_tf2_py) StdoutLine: {'line': b'----------------------------- Captured stdout call -----------------------------\n'}
+[0.779455] (learning_tf2_py) StdoutLine: {'line': b'\n'}
+[0.779521] (learning_tf2_py) StdoutLine: {'line': b'./setup.py:15:13: E131 continuation line unaligned for hanging indent\n'}
+[0.779588] (learning_tf2_py) StdoutLine: {'line': b"            (os.path.join('share', package_name, 'launch'), glob('launch/*')),\n"}
+[0.779719] (learning_tf2_py) StdoutLine: {'line': b'            ^\n'}
+[0.779788] (learning_tf2_py) StdoutLine: {'line': b'\n'}
+[0.779853] (learning_tf2_py) StdoutLine: {'line': b'./learning_tf2_py/static_turtle_tf2_broadcaster.py:16:1: E303 too many blank lines (3)\n'}
+[0.779919] (learning_tf2_py) StdoutLine: {'line': b'def quaternion_from_euler(ai, aj, ak):\n'}
+[0.780146] (learning_tf2_py) StdoutLine: {'line': b'^\n'}
+[0.780527] (learning_tf2_py) StdoutLine: {'line': b'\n'}
+[0.780596] (learning_tf2_py) StdoutLine: {'line': b'./launch/turtle_tf2_fixed_frame_demo.launch.py:19:7: W292 no newline at end of file\n'}
+[0.780664] (learning_tf2_py) StdoutLine: {'line': b'    ])      ^\n'}
+[0.780730] (learning_tf2_py) StdoutLine: {'line': b'\n'}
+[0.780795] (learning_tf2_py) StdoutLine: {'line': b'./launch/turtle_tf2_demo.launch.py:43:7: W292 no newline at end of file\n'}
+[0.780861] (learning_tf2_py) StdoutLine: {'line': b'    ])      ^\n'}
+[0.780926] (learning_tf2_py) StdoutLine: {'line': b'\n'}
+[0.781009] (learning_tf2_py) StdoutLine: {'line': b'1     E131 continuation line unaligned for hanging indent\n'}
+[0.781144] (learning_tf2_py) StdoutLine: {'line': b'1     E303 too many blank lines (3)\n'}
+[0.781329] (learning_tf2_py) StdoutLine: {'line': b'2     W292 no newline at end of file\n'}
+[0.781395] (learning_tf2_py) StdoutLine: {'line': b'\n'}
+[0.781491] (learning_tf2_py) StdoutLine: {'line': b'11 files checked\n'}
+[0.781559] (learning_tf2_py) StdoutLine: {'line': b'4 errors\n'}
+[0.781626] (learning_tf2_py) StdoutLine: {'line': b'\n'}
+[0.781692] (learning_tf2_py) StdoutLine: {'line': b"'E'-type errors: 2\n"}
+[0.781758] (learning_tf2_py) StdoutLine: {'line': b"'W'-type errors: 2\n"}
+[0.782268] (learning_tf2_py) StdoutLine: {'line': b'\n'}
+[0.782355] (learning_tf2_py) StdoutLine: {'line': b'Checked files:\n'}
+[0.782430] (learning_tf2_py) StdoutLine: {'line': b'\n'}
+[0.782502] (learning_tf2_py) StdoutLine: {'line': b'* ./setup.py\n'}
+[0.782571] (learning_tf2_py) StdoutLine: {'line': b'* ./learning_tf2_py/turtle_tf2_broadcaster.py\n'}
+[0.782639] (learning_tf2_py) StdoutLine: {'line': b'* ./learning_tf2_py/turtle_tf2_listener.py\n'}
+[0.782707] (learning_tf2_py) StdoutLine: {'line': b'* ./learning_tf2_py/fixed_frame_tf2_broadcaster.py\n'}
+[0.782774] (learning_tf2_py) StdoutLine: {'line': b'* ./learning_tf2_py/__init__.py\n'}
+[0.782841] (learning_tf2_py) StdoutLine: {'line': b'* ./learning_tf2_py/static_turtle_tf2_broadcaster.py\n'}
+[0.782908] (learning_tf2_py) StdoutLine: {'line': b'* ./test/test_copyright.py\n'}
+[0.782979] (learning_tf2_py) StdoutLine: {'line': b'* ./test/test_flake8.py\n'}
+[0.783051] (learning_tf2_py) StdoutLine: {'line': b'* ./test/test_pep257.py\n'}
+[0.783117] (learning_tf2_py) StdoutLine: {'line': b'* ./launch/turtle_tf2_fixed_frame_demo.launch.py\n'}
+[0.783182] (learning_tf2_py) StdoutLine: {'line': b'* ./launch/turtle_tf2_demo.launch.py\n'}
+[0.783252] (learning_tf2_py) StdoutLine: {'line': b'----------------------------- Captured stderr call -----------------------------\n'}
+[0.783317] (learning_tf2_py) StdoutLine: {'line': b'option --max-complexity: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future\n'}
+[0.783392] (learning_tf2_py) StdoutLine: {'line': b'--- generated xml file: /home/amir/ros2_ws/build/learning_tf2_py/pytest.xml ----\n'}
+[0.783458] (learning_tf2_py) StdoutLine: {'line': b'=========================== short test summary info ============================\n'}
+[0.783523] (learning_tf2_py) StdoutLine: {'line': b'FAILED test/test_flake8.py::test_flake8 - AssertionError: Found 4 code style ...\n'}
+[0.783587] (learning_tf2_py) StdoutLine: {'line': b'\x1b[31m============== \x1b[31m\x1b[1m1 failed\x1b[0m, \x1b[32m1 passed\x1b[0m, \x1b[33m1 skipped\x1b[0m, \x1b[33m2 warnings\x1b[0m\x1b[31m in 0.18s\x1b[0m\x1b[31m ==============\x1b[0m\n'}
+[0.783652] (learning_tf2_py) StderrLine: {'line': b'\x1b[33m=============================== warnings summary ===============================\x1b[0m\n'}
+[0.783734] (learning_tf2_py) StderrLine: {'line': b'test/test_flake8.py::test_flake8\n'}
+[0.783801] (learning_tf2_py) StderrLine: {'line': b'test/test_flake8.py::test_flake8\n'}
+[0.783864] (learning_tf2_py) StderrLine: {'line': b'  Warning: SelectableGroups dict interface is deprecated. Use select.\n'}
+[0.783928] (learning_tf2_py) StderrLine: {'line': b'\n'}
+[0.784000] (learning_tf2_py) StderrLine: {'line': b'-- Docs: https://docs.pytest.org/en/stable/warnings.html\n'}
+[0.784064] (py_launch_example) StdoutLine: {'line': b'\x1b[1m============================= test session starts ==============================\x1b[0m\n'}
+[0.784149] (py_launch_example) StdoutLine: {'line': b'platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0\n'}
+[0.784213] (py_launch_example) StdoutLine: {'line': b'cachedir: /home/amir/ros2_ws/build/py_launch_example/.pytest_cache\n'}
+[0.784275] (py_launch_example) StdoutLine: {'line': b'rootdir: /home/amir/ros2_ws/src/py_launch_example\n'}
+[0.784341] (py_launch_example) StdoutLine: {'line': b'plugins: ament-lint-0.12.14, ament-copyright-0.12.14, ament-pep257-0.12.14, launch-testing-ros-0.19.10, launch-testing-1.0.10, ament-xmllint-0.12.14, ament-flake8-0.12.14, cov-3.0.0, colcon-core-0.20.0\n'}
+[0.784405] (py_launch_example) StdoutLine: {'line': b'\x1b[1mcollecting ... \x1b[0m\x1b[1m\n'}
+[0.784468] (py_launch_example) StdoutLine: {'line': b'collected 3 items                                                              \x1b[0m\n'}
+[0.784530] (py_launch_example) StdoutLine: {'line': b'\n'}
+[0.784592] (py_launch_example) StdoutLine: {'line': b'test/test_copyright.py \x1b[33ms\x1b[0m\x1b[32m                                                 [ 33%]\x1b[0m\n'}
+[0.784661] (py_launch_example) StdoutLine: {'line': b'test/test_flake8.py \x1b[31mF\x1b[0m\x1b[31m                                                    [ 66%]\x1b[0m\n'}
+[0.784724] (py_launch_example) StdoutLine: {'line': b'test/test_pep257.py \x1b[32m.\x1b[0m\x1b[31m                                                    [100%]\x1b[0m\n'}
+[0.784787] (py_launch_example) StdoutLine: {'line': b'\n'}
+[0.784849] (py_launch_example) StdoutLine: {'line': b'=================================== FAILURES ===================================\n'}
+[0.784910] (py_launch_example) StdoutLine: {'line': b'\x1b[31m\x1b[1m_________________________________ test_flake8 __________________________________\x1b[0m\n'}
+[0.784978] (py_launch_example) StdoutLine: {'line': b'\x1b[1m\x1b[31mtest/test_flake8.py\x1b[0m:23: in test_flake8\n'}
+[0.785048] (launch_tutorial) CommandEnded: {'returncode': 1}
+[0.785366] (launch_tutorial) TestFailure: {'identifier': 'launch_tutorial'}
+[0.785392] (launch_tutorial) JobEnded: {'identifier': 'launch_tutorial', 'rc': 0}
+[0.799448] (py_pubsub) StdoutLine: {'line': b'\x1b[1m============================= test session starts ==============================\x1b[0m\n'}
+[0.799617] (py_pubsub) StdoutLine: {'line': b'platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0\n'}
+[0.801086] (-) TimerEvent: {}
+[0.802063] (py_pubsub) StdoutLine: {'line': b'cachedir: /home/amir/ros2_ws/build/py_pubsub/.pytest_cache\n'}
+[0.802171] (py_pubsub) StdoutLine: {'line': b'rootdir: /home/amir/ros2_ws/src/py_pubsub\n'}
+[0.802243] (py_pubsub) StdoutLine: {'line': b'plugins: ament-lint-0.12.14, ament-copyright-0.12.14, ament-pep257-0.12.14, launch-testing-ros-0.19.10, launch-testing-1.0.10, ament-xmllint-0.12.14, ament-flake8-0.12.14, cov-3.0.0, colcon-core-0.20.0\n'}
+[0.802812] (py_launch_example) StdoutLine: {'line': b'    \x1b[94massert\x1b[39;49;00m rc == \x1b[94m0\x1b[39;49;00m, \\\n'}
+[0.802978] (py_launch_example) StdoutLine: {'line': b'\x1b[1m\x1b[31mE   AssertionError: Found 2 code style errors / warnings:\x1b[0m\n'}
+[0.803057] (py_launch_example) StdoutLine: {'line': b'\x1b[1m\x1b[31mE     ./my_script_launch.py:11:7: W292 no newline at end of file\x1b[0m\n'}
+[0.803124] (py_launch_example) StdoutLine: {'line': b'\x1b[1m\x1b[31mE     ./launch/my_script_launch.py:11:7: W292 no newline at end of file\x1b[0m\n'}
+[0.803189] (py_launch_example) StdoutLine: {'line': b'\x1b[1m\x1b[31mE   assert 1 == 0\x1b[0m\n'}
+[0.803347] (py_launch_example) StdoutLine: {'line': b'----------------------------- Captured stdout call -----------------------------\n'}
+[0.803424] (py_launch_example) StdoutLine: {'line': b'\n'}
+[0.803490] (py_launch_example) StdoutLine: {'line': b'./my_script_launch.py:11:7: W292 no newline at end of file\n'}
+[0.803553] (py_launch_example) StdoutLine: {'line': b'    ])      ^\n'}
+[0.803614] (py_launch_example) StdoutLine: {'line': b'\n'}
+[0.803676] (py_launch_example) StdoutLine: {'line': b'./launch/my_script_launch.py:11:7: W292 no newline at end of file\n'}
+[0.803737] (py_launch_example) StdoutLine: {'line': b'    ])      ^\n'}
+[0.803799] (py_launch_example) StdoutLine: {'line': b'\n'}
+[0.803859] (py_launch_example) StdoutLine: {'line': b'2     W292 no newline at end of file\n'}
+[0.803920] (py_launch_example) StdoutLine: {'line': b'\n'}
+[0.803988] (py_launch_example) StdoutLine: {'line': b'7 files checked\n'}
+[0.804053] (py_launch_example) StdoutLine: {'line': b'2 errors\n'}
+[0.804113] (py_launch_example) StdoutLine: {'line': b'\n'}
+[0.804172] (py_launch_example) StdoutLine: {'line': b"'W'-type errors: 2\n"}
+[0.804232] (py_launch_example) StdoutLine: {'line': b'\n'}
+[0.804291] (py_launch_example) StdoutLine: {'line': b'Checked files:\n'}
+[0.804350] (py_launch_example) StdoutLine: {'line': b'\n'}
+[0.804410] (py_launch_example) StdoutLine: {'line': b'* ./setup.py\n'}
+[0.804469] (py_launch_example) StdoutLine: {'line': b'* ./my_script_launch.py\n'}
+[0.804529] (py_launch_example) StdoutLine: {'line': b'* ./py_launch_example/__init__.py\n'}
+[0.804588] (py_launch_example) StdoutLine: {'line': b'* ./test/test_copyright.py\n'}
+[0.804658] (py_launch_example) StdoutLine: {'line': b'* ./test/test_flake8.py\n'}
+[0.804718] (py_launch_example) StdoutLine: {'line': b'* ./test/test_pep257.py\n'}
+[0.804778] (py_launch_example) StdoutLine: {'line': b'* ./launch/my_script_launch.py\n'}
+[0.804839] (py_launch_example) StdoutLine: {'line': b'----------------------------- Captured stderr call -----------------------------\n'}
+[0.804902] (py_launch_example) StdoutLine: {'line': b'option --max-complexity: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future\n'}
+[0.804970] (py_launch_example) StderrLine: {'line': b'\x1b[33m=============================== warnings summary ===============================\x1b[0m\n'}
+[0.805050] (py_launch_example) StderrLine: {'line': b'test/test_flake8.py::test_flake8\n'}
+[0.805112] (py_launch_example) StderrLine: {'line': b'test/test_flake8.py::test_flake8\n'}
+[0.805171] (py_launch_example) StderrLine: {'line': b'  Warning: SelectableGroups dict interface is deprecated. Use select.\n'}
+[0.805231] (py_launch_example) StderrLine: {'line': b'\n'}
+[0.805290] (py_launch_example) StderrLine: {'line': b'-- Docs: https://docs.pytest.org/en/stable/warnings.html\n'}
+[0.805350] (py_launch_example) StdoutLine: {'line': b'-- generated xml file: /home/amir/ros2_ws/build/py_launch_example/pytest.xml ---\n'}
+[0.805413] (py_launch_example) StdoutLine: {'line': b'=========================== short test summary info ============================\n'}
+[0.805473] (py_launch_example) StdoutLine: {'line': b'FAILED test/test_flake8.py::test_flake8 - AssertionError: Found 2 code style ...\n'}
+[0.805533] (py_launch_example) StdoutLine: {'line': b'\x1b[31m============== \x1b[31m\x1b[1m1 failed\x1b[0m, \x1b[32m1 passed\x1b[0m, \x1b[33m1 skipped\x1b[0m, \x1b[33m2 warnings\x1b[0m\x1b[31m in 0.15s\x1b[0m\x1b[31m ==============\x1b[0m\n'}
+[0.847866] (py_pubsub) StdoutLine: {'line': b'\x1b[1mcollecting ... \x1b[0m\x1b[1m\n'}
+[0.848041] (py_pubsub) StdoutLine: {'line': b'collected 3 items                                                              \x1b[0m\n'}
+[0.848199] (py_pubsub) StdoutLine: {'line': b'\n'}
+[0.851779] (py_pubsub) StdoutLine: {'line': b'test/test_copyright.py \x1b[33ms\x1b[0m\x1b[32m                                                 [ 33%]\x1b[0m\n'}
+[0.901226] (-) TimerEvent: {}
+[0.918326] (py_pubsub) StdoutLine: {'line': b'test/test_flake8.py \x1b[31mF\x1b[0m\x1b[31m                                                    [ 66%]\x1b[0m\n'}
+[0.930119] (py_pubsub) StdoutLine: {'line': b'test/test_pep257.py \x1b[32m.\x1b[0m\x1b[31m                                                    [100%]\x1b[0m\n'}
+[0.930224] (py_pubsub) StdoutLine: {'line': b'\n'}
+[0.930294] (py_pubsub) StdoutLine: {'line': b'=================================== FAILURES ===================================\n'}
+[0.930359] (py_pubsub) StdoutLine: {'line': b'\x1b[31m\x1b[1m_________________________________ test_flake8 __________________________________\x1b[0m\n'}
+[0.930420] (py_pubsub) StdoutLine: {'line': b'\x1b[1m\x1b[31mtest/test_flake8.py\x1b[0m:23: in test_flake8\n'}
+[0.936735] (python_parameters) Command: {'cmd': ['/usr/bin/python3', '-m', 'pytest'], 'cwd': '/home/amir/ros2_ws/src/python_parameters', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'CONDA_PROMPT_MODIFIER': '(base)', 'HTTPS_PROXY': 'http://127.0.0.1:12334/', 'no_proxy': 'localhost,127.0.0.0/8,::1', 'USER': 'amir', 'LC_TIME': 'az_IR', 'all_proxy': 'socks://127.0.0.1:12334/', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'CONDA_BACKUP_QT_XCB_GL_INTEGRATION': '', 'HOME': '/home/amir', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/amir', 'DESKTOP_SESSION': 'ubuntu', 'NO_PROXY': 'localhost,127.0.0.0/8,::1', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'az_IR', 'SYSTEMD_EXEC_PID': '1968', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'https_proxy': 'http://127.0.0.1:12334/', 'ROS_DISTRO': 'humble', 'LOGNAME': 'amir', 'ALL_PROXY': 'socks://127.0.0.1:12334/', 'http_proxy': 'http://127.0.0.1:12334/', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'amir', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/amir/anaconda3/bin:/home/amir/anaconda3/condabin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/amir:@/tmp/.ICE-unix/1942,unix/amir:/tmp/.ICE-unix/1942', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'az_IR', 'ftp_proxy': 'http://127.0.0.1:12334/', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/b64bf932_87c0_4104_871a_471c5be64554', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'az_IR', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.KHL2A3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'QT_XCB_GL_INTEGRATION': 'none', 'GNOME_TERMINAL_SERVICE': ':1.154', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/amir/anaconda3/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/amir/ros2_ws/install/python_parameters:/opt/ros/humble', 'CONDA_PYTHON_EXE': '/home/amir/anaconda3/bin/python', 'SHELL': '/bin/bash', 'LC_NAME': 'az_IR', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'LC_MEASUREMENT': 'az_IR', 'LC_IDENTIFICATION': 'az_IR', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/amir/ros2_ws/build/python_parameters', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/amir/anaconda3/bin/conda', 'FTP_PROXY': 'http://127.0.0.1:12334/', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/amir/ros2_ws/install/python_parameters/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'HTTP_PROXY': 'http://127.0.0.1:12334/', 'LC_NUMERIC': 'az_IR', 'CONDA_PREFIX': '/home/amir/anaconda3', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'LC_PAPER': 'az_IR', 'COLCON': '1', 'VTE_VERSION': '6800', 'PYTHONDONTWRITEBYTECODE': '1', 'PYTEST_ADDOPTS': '--tb=short --junit-xml=/home/amir/ros2_ws/build/python_parameters/pytest.xml --junit-prefix=python_parameters -o cache_dir=/home/amir/ros2_ws/build/python_parameters/.pytest_cache'}, 'shell': False}
+[0.937616] (learning_tf2_py) CommandEnded: {'returncode': 1}
+[0.938587] (learning_tf2_py) TestFailure: {'identifier': 'learning_tf2_py'}
+[0.938832] (learning_tf2_py) JobEnded: {'identifier': 'learning_tf2_py', 'rc': 0}
+[0.939855] (action_tutorials_interfaces) Command: {'cmd': ['/usr/bin/ctest', '-C', 'Release', '-D', 'ExperimentalTest', '--no-compress-output', '-V', '--force-new-ctest-process', 'tests', '[package_selection_args]'], 'cwd': '/home/amir/ros2_ws/build/action_tutorials_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('HTTPS_PROXY', 'http://127.0.0.1:12334/'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('USER', 'amir'), ('LC_TIME', 'az_IR'), ('all_proxy', 'socks://127.0.0.1:12334/'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/amir/ros2_ws/install/action_tutorials_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('CONDA_BACKUP_QT_XCB_GL_INTEGRATION', ''), ('HOME', '/home/amir'), ('CONDA_SHLVL', '1'), ('OLDPWD', '/home/amir'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'az_IR'), ('SYSTEMD_EXEC_PID', '1968'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:12334/'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'amir'), ('ALL_PROXY', 'socks://127.0.0.1:12334/'), ('http_proxy', 'http://127.0.0.1:12334/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'amir'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/amir/anaconda3/bin:/home/amir/anaconda3/condabin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/amir:@/tmp/.ICE-unix/1942,unix/amir:/tmp/.ICE-unix/1942'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'az_IR'), ('ftp_proxy', 'http://127.0.0.1:12334/'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/b64bf932_87c0_4104_871a_471c5be64554'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'az_IR'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.KHL2A3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('QT_XCB_GL_INTEGRATION', 'none'), ('GNOME_TERMINAL_SERVICE', ':1.154'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/amir/anaconda3/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/amir/ros2_ws/install/action_tutorials_interfaces:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/amir/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'az_IR'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('LC_MEASUREMENT', 'az_IR'), ('LC_IDENTIFICATION', 'az_IR'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/amir/ros2_ws/build/action_tutorials_interfaces'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/amir/anaconda3/bin/conda'), ('FTP_PROXY', 'http://127.0.0.1:12334/'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/amir/ros2_ws/install/action_tutorials_interfaces/lib/python3.13/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:12334/'), ('LC_NUMERIC', 'az_IR'), ('CONDA_PREFIX', '/home/amir/anaconda3'), ('GSETTINGS_SCHEMA_DIR_CONDA_BACKUP', ''), ('LC_PAPER', 'az_IR'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/amir/ros2_ws/install/action_tutorials_interfaces')]), 'shell': False}
+[0.940386] (py_launch_example) CommandEnded: {'returncode': 1}
+[0.940649] (py_launch_example) TestFailure: {'identifier': 'py_launch_example'}
+[0.940669] (py_launch_example) JobEnded: {'identifier': 'py_launch_example', 'rc': 0}
+[0.944832] (action_tutorials_interfaces) StdoutLine: {'line': b'UpdateCTestConfiguration  from :/home/amir/ros2_ws/build/action_tutorials_interfaces/CTestConfiguration.ini\n'}
+[0.944920] (action_tutorials_interfaces) StdoutLine: {'line': b'Parse Config file:/home/amir/ros2_ws/build/action_tutorials_interfaces/CTestConfiguration.ini\n'}
+[0.944959] (action_tutorials_interfaces) StdoutLine: {'line': b'   Site: amir\n'}
+[0.944994] (action_tutorials_interfaces) StdoutLine: {'line': b'   Build name: (empty)\n'}
+[0.945102] (action_tutorials_interfaces) StdoutLine: {'line': b' Add coverage exclude regular expressions.\n'}
+[0.945222] (action_tutorials_interfaces) StdoutLine: {'line': b'Create new tag: 20250807-0612 - Experimental\n'}
+[0.945254] (action_tutorials_interfaces) StdoutLine: {'line': b'UpdateCTestConfiguration  from :/home/amir/ros2_ws/build/action_tutorials_interfaces/CTestConfiguration.ini\n'}
+[0.945284] (action_tutorials_interfaces) StdoutLine: {'line': b'Parse Config file:/home/amir/ros2_ws/build/action_tutorials_interfaces/CTestConfiguration.ini\n'}
+[0.945345] (action_tutorials_interfaces) StdoutLine: {'line': b'Test project /home/amir/ros2_ws/build/action_tutorials_interfaces\n'}
+[0.945376] (action_tutorials_interfaces) StdoutLine: {'line': b'Constructing a list of tests\n'}
+[0.945496] (action_tutorials_interfaces) StdoutLine: {'line': b'Done constructing a list of tests\n'}
+[0.945536] (action_tutorials_interfaces) StdoutLine: {'line': b'Updating test list for fixtures\n'}
+[0.945568] (action_tutorials_interfaces) StdoutLine: {'line': b'Added 0 tests to meet fixture requirements\n'}
+[0.945598] (action_tutorials_interfaces) StdoutLine: {'line': b'Checking test dependency graph...\n'}
+[0.945627] (action_tutorials_interfaces) StdoutLine: {'line': b'Checking test dependency graph end\n'}
+[0.945668] (action_tutorials_interfaces) StdoutLine: {'line': b'test 1\n'}
+[0.945720] (action_tutorials_interfaces) StdoutLine: {'line': b'    Start 1: lint_cmake\n'}
+[0.945751] (action_tutorials_interfaces) StdoutLine: {'line': b'\n'}
+[0.945784] (action_tutorials_interfaces) StdoutLine: {'line': b'1: Test command: /home/amir/anaconda3/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/amir/ros2_ws/build/action_tutorials_interfaces/test_results/action_tutorials_interfaces/lint_cmake.xunit.xml" "--package-name" "action_tutorials_interfaces" "--output-file" "/home/amir/ros2_ws/build/action_tutorials_interfaces/ament_lint_cmake/lint_cmake.txt" "--command" "/opt/ros/humble/bin/ament_lint_cmake" "--xunit-file" "/home/amir/ros2_ws/build/action_tutorials_interfaces/test_results/action_tutorials_interfaces/lint_cmake.xunit.xml"\n'}
+[0.945817] (action_tutorials_interfaces) StdoutLine: {'line': b'1: Test timeout computed to be: 60\n'}
+[0.950094] (py_srvcli) StdoutLine: {'line': b'\x1b[1m============================= test session starts ==============================\x1b[0m\n'}
+[0.950156] (py_srvcli) StdoutLine: {'line': b'platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0\n'}
+[0.952705] (py_srvcli) StdoutLine: {'line': b'cachedir: /home/amir/ros2_ws/build/py_srvcli/.pytest_cache\n'}
+[0.952761] (py_srvcli) StdoutLine: {'line': b'rootdir: /home/amir/ros2_ws/src/py_srvcli\n'}
+[0.952789] (py_srvcli) StdoutLine: {'line': b'plugins: ament-lint-0.12.14, ament-copyright-0.12.14, ament-pep257-0.12.14, launch-testing-ros-0.19.10, launch-testing-1.0.10, ament-xmllint-0.12.14, ament-flake8-0.12.14, cov-3.0.0, colcon-core-0.20.0\n'}
+[0.953944] (py_pubsub) StdoutLine: {'line': b'    \x1b[94massert\x1b[39;49;00m rc == \x1b[94m0\x1b[39;49;00m, \\\n'}
+[0.954070] (py_pubsub) StdoutLine: {'line': b'\x1b[1m\x1b[31mE   AssertionError: Found 1 code style errors / warnings:\x1b[0m\n'}
+[0.954243] (py_pubsub) StdoutLine: {'line': b'\x1b[1m\x1b[31mE     ./setup.py:13:1: W293 blank line contains whitespace\x1b[0m\n'}
+[0.954333] (py_pubsub) StdoutLine: {'line': b'\x1b[1m\x1b[31mE   assert 1 == 0\x1b[0m\n'}
+[0.954362] (py_pubsub) StdoutLine: {'line': b'----------------------------- Captured stdout call -----------------------------\n'}
+[0.954390] (py_pubsub) StdoutLine: {'line': b'\n'}
+[0.954419] (py_pubsub) StdoutLine: {'line': b'./setup.py:13:1: W293 blank line contains whitespace\n'}
+[0.954447] (py_pubsub) StdoutLine: {'line': b'        \n'}
+[0.954474] (py_pubsub) StdoutLine: {'line': b'^\n'}
+[0.954502] (py_pubsub) StdoutLine: {'line': b'\n'}
+[0.954530] (py_pubsub) StdoutLine: {'line': b'1     W293 blank line contains whitespace\n'}
+[0.954557] (py_pubsub) StdoutLine: {'line': b'\n'}
+[0.954586] (py_pubsub) StdoutLine: {'line': b'7 files checked\n'}
+[0.954614] (py_pubsub) StdoutLine: {'line': b'1 errors\n'}
+[0.954642] (py_pubsub) StdoutLine: {'line': b'\n'}
+[0.954669] (py_pubsub) StdoutLine: {'line': b"'W'-type errors: 1\n"}
+[0.954696] (py_pubsub) StdoutLine: {'line': b'\n'}
+[0.954723] (py_pubsub) StdoutLine: {'line': b'Checked files:\n'}
+[0.954750] (py_pubsub) StdoutLine: {'line': b'\n'}
+[0.954776] (py_pubsub) StdoutLine: {'line': b'* ./setup.py\n'}
+[0.954804] (py_pubsub) StdoutLine: {'line': b'* ./test/test_copyright.py\n'}
+[0.954898] (py_pubsub) StdoutLine: {'line': b'* ./test/test_flake8.py\n'}
+[0.954929] (py_pubsub) StdoutLine: {'line': b'* ./test/test_pep257.py\n'}
+[0.954957] (py_pubsub) StdoutLine: {'line': b'* ./py_pubsub/subscriber_member_function.py\n'}
+[0.954991] (py_pubsub) StdoutLine: {'line': b'* ./py_pubsub/__init__.py\n'}
+[0.955019] (py_pubsub) StdoutLine: {'line': b'* ./py_pubsub/publisher_member_function.py\n'}
+[0.955047] (py_pubsub) StderrLine: {'line': b'\x1b[33m=============================== warnings summary ===============================\x1b[0m\n'}
+[0.955105] (py_pubsub) StdoutLine: {'line': b'----------------------------- Captured stderr call -----------------------------\n'}
+[0.955133] (py_pubsub) StdoutLine: {'line': b'option --max-complexity: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future\n'}
+[0.955160] (py_pubsub) StderrLine: {'line': b'test/test_flake8.py::test_flake8\n'}
+[0.955186] (py_pubsub) StderrLine: {'line': b'test/test_flake8.py::test_flake8\n'}
+[0.955213] (py_pubsub) StderrLine: {'line': b'  Warning: SelectableGroups dict interface is deprecated. Use select.\n'}
+[0.955238] (py_pubsub) StderrLine: {'line': b'\n'}
+[0.955264] (py_pubsub) StderrLine: {'line': b'-- Docs: https://docs.pytest.org/en/stable/warnings.html\n'}
+[0.955288] (py_pubsub) StdoutLine: {'line': b'------ generated xml file: /home/amir/ros2_ws/build/py_pubsub/pytest.xml -------\n'}
+[0.955314] (py_pubsub) StdoutLine: {'line': b'=========================== short test summary info ============================\n'}
+[0.955339] (py_pubsub) StdoutLine: {'line': b'FAILED test/test_flake8.py::test_flake8 - AssertionError: Found 1 code style ...\n'}
+[0.955365] (py_pubsub) StdoutLine: {'line': b'\x1b[31m============== \x1b[31m\x1b[1m1 failed\x1b[0m, \x1b[32m1 passed\x1b[0m, \x1b[33m1 skipped\x1b[0m, \x1b[33m2 warnings\x1b[0m\x1b[31m in 0.15s\x1b[0m\x1b[31m ==============\x1b[0m\n'}
+[0.999750] (py_srvcli) StdoutLine: {'line': b'\x1b[1mcollecting ... \x1b[0m\x1b[1m\n'}
+[0.999918] (py_srvcli) StdoutLine: {'line': b'collected 3 items                                                              \x1b[0m\n'}
+[0.999957] (py_srvcli) StdoutLine: {'line': b'\n'}
+[1.001294] (-) TimerEvent: {}
+[1.003564] (py_pubsub) CommandEnded: {'returncode': 1}
+[1.004010] (py_pubsub) TestFailure: {'identifier': 'py_pubsub'}
+[1.004030] (py_pubsub) JobEnded: {'identifier': 'py_pubsub', 'rc': 0}
+[1.004252] (action_tutorials_interfaces) StdoutLine: {'line': b"1: -- run_test.py: invoking following command in '/home/amir/ros2_ws/action_tutorials_interfaces':\n"}
+[1.004305] (action_tutorials_interfaces) StdoutLine: {'line': b'1:  - /opt/ros/humble/bin/ament_lint_cmake --xunit-file /home/amir/ros2_ws/build/action_tutorials_interfaces/test_results/action_tutorials_interfaces/lint_cmake.xunit.xml\n'}
+[1.004337] (py_srvcli) StdoutLine: {'line': b'test/test_copyright.py \x1b[33ms\x1b[0m\x1b[32m                                                 [ 33%]\x1b[0m\n'}
+[1.046323] (action_tutorials_interfaces) StdoutLine: {'line': b'1: \n'}
+[1.046447] (action_tutorials_interfaces) StdoutLine: {'line': b'1: No problems found\n'}
+[1.052637] (action_tutorials_interfaces) StdoutLine: {'line': b'1: -- run_test.py: return code 0\n'}
+[1.052823] (action_tutorials_interfaces) StdoutLine: {'line': b"1: -- run_test.py: verify result file '/home/amir/ros2_ws/build/action_tutorials_interfaces/test_results/action_tutorials_interfaces/lint_cmake.xunit.xml'\n"}
+[1.059236] (action_tutorials_interfaces) StdoutLine: {'line': b'1/2 Test #1: lint_cmake .......................   Passed    0.11 sec\n'}
+[1.059451] (action_tutorials_interfaces) StdoutLine: {'line': b'test 2\n'}
+[1.059535] (action_tutorials_interfaces) StdoutLine: {'line': b'    Start 2: xmllint\n'}
+[1.059607] (action_tutorials_interfaces) StdoutLine: {'line': b'\n'}
+[1.059673] (action_tutorials_interfaces) StdoutLine: {'line': b'2: Test command: /home/amir/anaconda3/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/amir/ros2_ws/build/action_tutorials_interfaces/test_results/action_tutorials_interfaces/xmllint.xunit.xml" "--package-name" "action_tutorials_interfaces" "--output-file" "/home/amir/ros2_ws/build/action_tutorials_interfaces/ament_xmllint/xmllint.txt" "--command" "/opt/ros/humble/bin/ament_xmllint" "--xunit-file" "/home/amir/ros2_ws/build/action_tutorials_interfaces/test_results/action_tutorials_interfaces/xmllint.xunit.xml"\n'}
+[1.059745] (action_tutorials_interfaces) StdoutLine: {'line': b'2: Test timeout computed to be: 60\n'}
+[1.074635] (py_srvcli) StdoutLine: {'line': b'test/test_flake8.py \x1b[31mF\x1b[0m\x1b[31m                                                    [ 66%]\x1b[0m\n'}
+[1.086322] (py_srvcli) StdoutLine: {'line': b'test/test_pep257.py \x1b[32m.\x1b[0m\x1b[31m                                                    [100%]\x1b[0m\n'}
+[1.086496] (py_srvcli) StdoutLine: {'line': b'\n'}
+[1.086571] (py_srvcli) StdoutLine: {'line': b'=================================== FAILURES ===================================\n'}
+[1.086640] (py_srvcli) StdoutLine: {'line': b'\x1b[31m\x1b[1m_________________________________ test_flake8 __________________________________\x1b[0m\n'}
+[1.086723] (py_srvcli) StdoutLine: {'line': b'\x1b[1m\x1b[31mtest/test_flake8.py\x1b[0m:23: in test_flake8\n'}
+[1.101484] (-) TimerEvent: {}
+[1.103205] (action_tutorials_interfaces) StdoutLine: {'line': b"2: -- run_test.py: invoking following command in '/home/amir/ros2_ws/action_tutorials_interfaces':\n"}
+[1.103359] (action_tutorials_interfaces) StdoutLine: {'line': b'2:  - /opt/ros/humble/bin/ament_xmllint --xunit-file /home/amir/ros2_ws/build/action_tutorials_interfaces/test_results/action_tutorials_interfaces/xmllint.xunit.xml\n'}
+[1.109950] (py_srvcli) StdoutLine: {'line': b'    \x1b[94massert\x1b[39;49;00m rc == \x1b[94m0\x1b[39;49;00m, \\\n'}
+[1.110099] (py_srvcli) StdoutLine: {'line': b'\x1b[1m\x1b[31mE   AssertionError: Found 2 code style errors / warnings:\x1b[0m\n'}
+[1.110292] (py_srvcli) StdoutLine: {'line': b'\x1b[1m\x1b[31mE     ./py_srvcli/client_member_function.py:39:11: W292 no newline at end of file\x1b[0m\n'}
+[1.110417] (py_srvcli) StdoutLine: {'line': b'\x1b[1m\x1b[31mE     ./py_srvcli/service_member_function.py:31:11: W292 no newline at end of file\x1b[0m\n'}
+[1.110529] (py_srvcli) StdoutLine: {'line': b'\x1b[1m\x1b[31mE   assert 1 == 0\x1b[0m\n'}
+[1.110591] (py_srvcli) StdoutLine: {'line': b'----------------------------- Captured stdout call -----------------------------\n'}
+[1.110654] (py_srvcli) StdoutLine: {'line': b'\n'}
+[1.110715] (py_srvcli) StdoutLine: {'line': b'./py_srvcli/client_member_function.py:39:11: W292 no newline at end of file\n'}
+[1.110776] (py_srvcli) StdoutLine: {'line': b'    main()          ^\n'}
+[1.110836] (py_srvcli) StdoutLine: {'line': b'\n'}
+[1.110896] (py_srvcli) StdoutLine: {'line': b'./py_srvcli/service_member_function.py:31:11: W292 no newline at end of file\n'}
+[1.110957] (py_srvcli) StdoutLine: {'line': b'    main()          ^\n'}
+[1.111027] (py_srvcli) StdoutLine: {'line': b'\n'}
+[1.111090] (py_srvcli) StdoutLine: {'line': b'2     W292 no newline at end of file\n'}
+[1.111150] (py_srvcli) StdoutLine: {'line': b'\n'}
+[1.111210] (py_srvcli) StdoutLine: {'line': b'7 files checked\n'}
+[1.111271] (py_srvcli) StdoutLine: {'line': b'2 errors\n'}
+[1.111331] (py_srvcli) StdoutLine: {'line': b'\n'}
+[1.111390] (py_srvcli) StdoutLine: {'line': b"'W'-type errors: 2\n"}
+[1.111451] (py_srvcli) StdoutLine: {'line': b'\n'}
+[1.111510] (py_srvcli) StdoutLine: {'line': b'Checked files:\n'}
+[1.111571] (py_srvcli) StdoutLine: {'line': b'\n'}
+[1.111630] (py_srvcli) StdoutLine: {'line': b'* ./setup.py\n'}
+[1.111690] (py_srvcli) StdoutLine: {'line': b'* ./test/test_copyright.py\n'}
+[1.111749] (py_srvcli) StdoutLine: {'line': b'* ./test/test_flake8.py\n'}
+[1.111809] (py_srvcli) StdoutLine: {'line': b'* ./test/test_pep257.py\n'}
+[1.111868] (py_srvcli) StdoutLine: {'line': b'* ./py_srvcli/client_member_function.py\n'}
+[1.111930] (py_srvcli) StdoutLine: {'line': b'* ./py_srvcli/service_member_function.py\n'}
+[1.112005] (py_srvcli) StdoutLine: {'line': b'* ./py_srvcli/__init__.py\n'}
+[1.112068] (py_srvcli) StdoutLine: {'line': b'----------------------------- Captured stderr call -----------------------------\n'}
+[1.112130] (py_srvcli) StdoutLine: {'line': b'option --max-complexity: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future\n'}
+[1.112193] (py_srvcli) StdoutLine: {'line': b'------ generated xml file: /home/amir/ros2_ws/build/py_srvcli/pytest.xml -------\n'}
+[1.112256] (py_srvcli) StdoutLine: {'line': b'=========================== short test summary info ============================\n'}
+[1.112318] (py_srvcli) StdoutLine: {'line': b'FAILED test/test_flake8.py::test_flake8 - AssertionError: Found 2 code style ...\n'}
+[1.112380] (py_srvcli) StdoutLine: {'line': b'\x1b[31m============== \x1b[31m\x1b[1m1 failed\x1b[0m, \x1b[32m1 passed\x1b[0m, \x1b[33m1 skipped\x1b[0m, \x1b[33m2 warnings\x1b[0m\x1b[31m in 0.16s\x1b[0m\x1b[31m ==============\x1b[0m\n'}
+[1.112442] (py_srvcli) StderrLine: {'line': b'\x1b[33m=============================== warnings summary ===============================\x1b[0m\n'}
+[1.112532] (py_srvcli) StderrLine: {'line': b'test/test_flake8.py::test_flake8\n'}
+[1.112595] (py_srvcli) StderrLine: {'line': b'test/test_flake8.py::test_flake8\n'}
+[1.112656] (py_srvcli) StderrLine: {'line': b'  Warning: SelectableGroups dict interface is deprecated. Use select.\n'}
+[1.112716] (py_srvcli) StderrLine: {'line': b'\n'}
+[1.112777] (py_srvcli) StderrLine: {'line': b'-- Docs: https://docs.pytest.org/en/stable/warnings.html\n'}
+[1.115449] (python_parameters) StdoutLine: {'line': b'\x1b[1m============================= test session starts ==============================\x1b[0m\n'}
+[1.115605] (python_parameters) StdoutLine: {'line': b'platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0\n'}
+[1.118124] (python_parameters) StdoutLine: {'line': b'cachedir: /home/amir/ros2_ws/build/python_parameters/.pytest_cache\n'}
+[1.118277] (python_parameters) StdoutLine: {'line': b'rootdir: /home/amir/ros2_ws/src/python_parameters\n'}
+[1.118348] (python_parameters) StdoutLine: {'line': b'plugins: ament-lint-0.12.14, ament-copyright-0.12.14, ament-pep257-0.12.14, launch-testing-ros-0.19.10, launch-testing-1.0.10, ament-xmllint-0.12.14, ament-flake8-0.12.14, cov-3.0.0, colcon-core-0.20.0\n'}
+[1.159718] (py_srvcli) CommandEnded: {'returncode': 1}
+[1.160207] (py_srvcli) TestFailure: {'identifier': 'py_srvcli'}
+[1.160235] (py_srvcli) JobEnded: {'identifier': 'py_srvcli', 'rc': 0}
+[1.162533] (python_parameters) StdoutLine: {'line': b'\x1b[1mcollecting ... \x1b[0m\x1b[1m\n'}
+[1.162631] (python_parameters) StdoutLine: {'line': b'collected 3 items                                                              \x1b[0m\n'}
+[1.162703] (python_parameters) StdoutLine: {'line': b'\n'}
+[1.166373] (python_parameters) StdoutLine: {'line': b'test/test_copyright.py \x1b[33ms\x1b[0m\x1b[32m                                                 [ 33%]\x1b[0m\n'}
+[1.201648] (-) TimerEvent: {}
+[1.233864] (python_parameters) StdoutLine: {'line': b'test/test_flake8.py \x1b[31mF\x1b[0m\x1b[31m                                                    [ 66%]\x1b[0m\n'}
+[1.243767] (python_parameters) StdoutLine: {'line': b'test/test_pep257.py \x1b[32m.\x1b[0m\x1b[31m                                                    [100%]\x1b[0m\n'}
+[1.243849] (python_parameters) StdoutLine: {'line': b'\n'}
+[1.243886] (python_parameters) StdoutLine: {'line': b'=================================== FAILURES ===================================\n'}
+[1.243918] (python_parameters) StdoutLine: {'line': b'\x1b[31m\x1b[1m_________________________________ test_flake8 __________________________________\x1b[0m\n'}
+[1.243947] (python_parameters) StdoutLine: {'line': b'\x1b[1m\x1b[31mtest/test_flake8.py\x1b[0m:23: in test_flake8\n'}
+[1.267064] (python_parameters) StdoutLine: {'line': b'    \x1b[94massert\x1b[39;49;00m rc == \x1b[94m0\x1b[39;49;00m, \\\n'}
+[1.267305] (python_parameters) StdoutLine: {'line': b'\x1b[1m\x1b[31mE   AssertionError: Found 4 code style errors / warnings:\x1b[0m\n'}
+[1.267346] (python_parameters) StdoutLine: {'line': b'\x1b[1m\x1b[31mE     ./python_parameters/python_parameters_node.py:4:1: E302 expected 2 blank lines, found 1\x1b[0m\n'}
+[1.267382] (python_parameters) StdoutLine: {'line': b'\x1b[1m\x1b[31mE     ./python_parameters/python_parameters_node.py:25:1: E302 expected 2 blank lines, found 1\x1b[0m\n'}
+[1.267510] (python_parameters) StdoutLine: {'line': b'\x1b[1m\x1b[31mE     ./python_parameters/python_parameters_node.py:30:1: E305 expected 2 blank lines after class or function definition, found 1\x1b[0m\n'}
+[1.267577] (python_parameters) StdoutLine: {'line': b'\x1b[1m\x1b[31mE     ./python_parameters/python_parameters_node.py:31:11: W292 no newline at end of file\x1b[0m\n'}
+[1.267611] (python_parameters) StdoutLine: {'line': b'\x1b[1m\x1b[31mE   assert 1 == 0\x1b[0m\n'}
+[1.267640] (python_parameters) StdoutLine: {'line': b'----------------------------- Captured stdout call -----------------------------\n'}
+[1.267668] (python_parameters) StdoutLine: {'line': b'\n'}
+[1.267695] (python_parameters) StdoutLine: {'line': b'./python_parameters/python_parameters_node.py:4:1: E302 expected 2 blank lines, found 1\n'}
+[1.267731] (python_parameters) StdoutLine: {'line': b'class MinimalParam(rclpy.node.Node):\n'}
+[1.267757] (python_parameters) StdoutLine: {'line': b'^\n'}
+[1.267783] (python_parameters) StdoutLine: {'line': b'\n'}
+[1.267811] (python_parameters) StdoutLine: {'line': b'./python_parameters/python_parameters_node.py:25:1: E302 expected 2 blank lines, found 1\n'}
+[1.267838] (python_parameters) StdoutLine: {'line': b'def main():\n'}
+[1.267864] (python_parameters) StdoutLine: {'line': b'^\n'}
+[1.267890] (python_parameters) StdoutLine: {'line': b'\n'}
+[1.267915] (python_parameters) StdoutLine: {'line': b'./python_parameters/python_parameters_node.py:30:1: E305 expected 2 blank lines after class or function definition, found 1\n'}
+[1.267941] (python_parameters) StdoutLine: {'line': b"if __name__ == '__main__':\n"}
+[1.267973] (python_parameters) StdoutLine: {'line': b'^\n'}
+[1.268000] (python_parameters) StdoutLine: {'line': b'\n'}
+[1.268026] (python_parameters) StdoutLine: {'line': b'./python_parameters/python_parameters_node.py:31:11: W292 no newline at end of file\n'}
+[1.268053] (python_parameters) StdoutLine: {'line': b'    main()          ^\n'}
+[1.268079] (python_parameters) StdoutLine: {'line': b'\n'}
+[1.268105] (python_parameters) StdoutLine: {'line': b'2     E302 expected 2 blank lines, found 1\n'}
+[1.268130] (python_parameters) StdoutLine: {'line': b'1     E305 expected 2 blank lines after class or function definition, found 1\n'}
+[1.268156] (python_parameters) StdoutLine: {'line': b'1     W292 no newline at end of file\n'}
+[1.268182] (python_parameters) StdoutLine: {'line': b'\n'}
+[1.268207] (python_parameters) StdoutLine: {'line': b'6 files checked\n'}
+[1.268232] (python_parameters) StdoutLine: {'line': b'4 errors\n'}
+[1.268258] (python_parameters) StdoutLine: {'line': b'\n'}
+[1.268283] (python_parameters) StdoutLine: {'line': b"'E'-type errors: 3\n"}
+[1.268309] (python_parameters) StdoutLine: {'line': b"'W'-type errors: 1\n"}
+[1.268335] (python_parameters) StdoutLine: {'line': b'\n'}
+[1.268359] (python_parameters) StdoutLine: {'line': b'Checked files:\n'}
+[1.268384] (python_parameters) StdoutLine: {'line': b'\n'}
+[1.268408] (python_parameters) StdoutLine: {'line': b'* ./setup.py\n'}
+[1.268433] (python_parameters) StdoutLine: {'line': b'* ./test/test_copyright.py\n'}
+[1.268458] (python_parameters) StdoutLine: {'line': b'* ./test/test_flake8.py\n'}
+[1.268482] (python_parameters) StdoutLine: {'line': b'* ./test/test_pep257.py\n'}
+[1.268508] (python_parameters) StdoutLine: {'line': b'* ./python_parameters/python_parameters_node.py\n'}
+[1.268532] (python_parameters) StdoutLine: {'line': b'* ./python_parameters/__init__.py\n'}
+[1.268557] (python_parameters) StdoutLine: {'line': b'----------------------------- Captured stderr call -----------------------------\n'}
+[1.268583] (python_parameters) StdoutLine: {'line': b'option --max-complexity: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future\n'}
+[1.268608] (python_parameters) StderrLine: {'line': b'\x1b[33m=============================== warnings summary ===============================\x1b[0m\n'}
+[1.268652] (python_parameters) StderrLine: {'line': b'test/test_flake8.py::test_flake8\n'}
+[1.268680] (python_parameters) StderrLine: {'line': b'test/test_flake8.py::test_flake8\n'}
+[1.268705] (python_parameters) StderrLine: {'line': b'  Warning: SelectableGroups dict interface is deprecated. Use select.\n'}
+[1.268732] (python_parameters) StderrLine: {'line': b'\n'}
+[1.268757] (python_parameters) StderrLine: {'line': b'-- Docs: https://docs.pytest.org/en/stable/warnings.html\n'}
+[1.268783] (python_parameters) StdoutLine: {'line': b'-- generated xml file: /home/amir/ros2_ws/build/python_parameters/pytest.xml ---\n'}
+[1.268811] (python_parameters) StdoutLine: {'line': b'=========================== short test summary info ============================\n'}
+[1.268838] (python_parameters) StdoutLine: {'line': b'FAILED test/test_flake8.py::test_flake8 - AssertionError: Found 4 code style ...\n'}
+[1.268866] (python_parameters) StdoutLine: {'line': b'\x1b[31m============== \x1b[31m\x1b[1m1 failed\x1b[0m, \x1b[32m1 passed\x1b[0m, \x1b[33m1 skipped\x1b[0m, \x1b[33m2 warnings\x1b[0m\x1b[31m in 0.15s\x1b[0m\x1b[31m ==============\x1b[0m\n'}
+[1.301824] (-) TimerEvent: {}
+[1.312826] (python_parameters) CommandEnded: {'returncode': 1}
+[1.313214] (python_parameters) TestFailure: {'identifier': 'python_parameters'}
+[1.313235] (python_parameters) JobEnded: {'identifier': 'python_parameters', 'rc': 0}
+[1.402130] (-) TimerEvent: {}
+[1.502923] (-) TimerEvent: {}
+[1.603702] (-) TimerEvent: {}
+[1.704562] (-) TimerEvent: {}
+[1.805374] (-) TimerEvent: {}
+[1.906132] (-) TimerEvent: {}
+[2.006902] (-) TimerEvent: {}
+[2.107584] (-) TimerEvent: {}
+[2.208399] (-) TimerEvent: {}
+[2.309284] (-) TimerEvent: {}
+[2.410077] (-) TimerEvent: {}
+[2.511011] (-) TimerEvent: {}
+[2.611721] (-) TimerEvent: {}
+[2.712620] (-) TimerEvent: {}
+[2.748826] (action_tutorials_interfaces) StdoutLine: {'line': b"2: File 'package.xml' is invalid:\n"}
+[2.749193] (action_tutorials_interfaces) StdoutLine: {'line': b"2: /home/amir/ros2_ws/action_tutorials_interfaces/package.xml:17: Schemas validity error : Element 'test_depend': This element is not expected. Expected is one of ( member_of_group, export ).\n"}
+[2.749328] (action_tutorials_interfaces) StdoutLine: {'line': b'2: /home/amir/ros2_ws/action_tutorials_interfaces/package.xml fails to validate\n'}
+[2.749467] (action_tutorials_interfaces) StdoutLine: {'line': b'2: \n'}
+[2.749566] (action_tutorials_interfaces) StdoutLine: {'line': b'2: 1 files are invalid\n'}
+[2.765104] (action_tutorials_interfaces) StdoutLine: {'line': b'2: -- run_test.py: return code 1\n'}
+[2.765258] (action_tutorials_interfaces) StdoutLine: {'line': b"2: -- run_test.py: verify result file '/home/amir/ros2_ws/build/action_tutorials_interfaces/test_results/action_tutorials_interfaces/xmllint.xunit.xml'\n"}
+[2.778011] (action_tutorials_interfaces) StdoutLine: {'line': b'2/2 Test #2: xmllint ..........................***Failed    1.72 sec\n'}
+[2.778326] (action_tutorials_interfaces) StdoutLine: {'line': b'\n'}
+[2.778449] (action_tutorials_interfaces) StdoutLine: {'line': b'50% tests passed\x1b[0;0m, \x1b[0;31m1 tests failed\x1b[0;0m out of 2\n'}
+[2.778507] (action_tutorials_interfaces) StdoutLine: {'line': b'\n'}
+[2.778555] (action_tutorials_interfaces) StdoutLine: {'line': b'Label Time Summary:\n'}
+[2.778600] (action_tutorials_interfaces) StdoutLine: {'line': b'lint_cmake    =   0.11 sec*proc (1 test)\n'}
+[2.778651] (action_tutorials_interfaces) StdoutLine: {'line': b'linter        =   1.83 sec*proc (2 tests)\n'}
+[2.778697] (action_tutorials_interfaces) StdoutLine: {'line': b'xmllint       =   1.72 sec*proc (1 test)\n'}
+[2.778741] (action_tutorials_interfaces) StdoutLine: {'line': b'\n'}
+[2.778787] (action_tutorials_interfaces) StdoutLine: {'line': b'Total Test time (real) =   1.83 sec\n'}
+[2.778830] (action_tutorials_interfaces) StdoutLine: {'line': b'\n'}
+[2.778872] (action_tutorials_interfaces) StdoutLine: {'line': b'The following tests FAILED:\n'}
+[2.778916] (action_tutorials_interfaces) StdoutLine: {'line': b'\t\x1b[0;31m  2 - xmllint (Failed)\x1b[0;0m\n'}
+[2.781101] (action_tutorials_interfaces) StderrLine: {'line': b'Errors while running CTest\n'}
+[2.781257] (action_tutorials_interfaces) StderrLine: {'line': b'Output from these tests are in: /home/amir/ros2_ws/build/action_tutorials_interfaces/Testing/Temporary/LastTest.log\n'}
+[2.781319] (action_tutorials_interfaces) StderrLine: {'line': b'Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.\n'}
+[2.783838] (action_tutorials_interfaces) CommandEnded: {'returncode': 8}
+[2.784404] (action_tutorials_interfaces) TestFailure: {'identifier': 'action_tutorials_interfaces'}
+[2.784423] (action_tutorials_interfaces) JobEnded: {'identifier': 'action_tutorials_interfaces', 'rc': 0}
+[2.784948] (-) EventReactorShutdown: {}

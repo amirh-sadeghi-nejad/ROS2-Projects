@@ -1,0 +1,71 @@
+[0.923s] Invoking command in '/home/amir/ros2_ws/src/python_parameters': AMENT_PREFIX_PATH=/home/amir/ros2_ws/install/python_parameters:${AMENT_PREFIX_PATH} CONDA_PROMPT_MODIFIER=(base) PYTEST_ADDOPTS=--tb=short --junit-xml=/home/amir/ros2_ws/build/python_parameters/pytest.xml --junit-prefix=python_parameters -o cache_dir=/home/amir/ros2_ws/build/python_parameters/.pytest_cache PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/amir/ros2_ws/install/python_parameters/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -m pytest
+[1.101s] [1m============================= test session starts ==============================[0m
+[1.101s] platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0
+[1.103s] cachedir: /home/amir/ros2_ws/build/python_parameters/.pytest_cache
+[1.104s] rootdir: /home/amir/ros2_ws/src/python_parameters
+[1.104s] plugins: ament-lint-0.12.14, ament-copyright-0.12.14, ament-pep257-0.12.14, launch-testing-ros-0.19.10, launch-testing-1.0.10, ament-xmllint-0.12.14, ament-flake8-0.12.14, cov-3.0.0, colcon-core-0.20.0
+[1.148s] [1mcollecting ... [0m[1m
+[1.148s] collected 3 items                                                              [0m
+[1.148s] 
+[1.152s] test/test_copyright.py [33ms[0m[32m                                                 [ 33%][0m
+[1.219s] test/test_flake8.py [31mF[0m[31m                                                    [ 66%][0m
+[1.229s] test/test_pep257.py [32m.[0m[31m                                                    [100%][0m
+[1.229s] 
+[1.229s] =================================== FAILURES ===================================
+[1.229s] [31m[1m_________________________________ test_flake8 __________________________________[0m
+[1.229s] [1m[31mtest/test_flake8.py[0m:23: in test_flake8
+[1.253s]     [94massert[39;49;00m rc == [94m0[39;49;00m, \
+[1.253s] [1m[31mE   AssertionError: Found 4 code style errors / warnings:[0m
+[1.253s] [1m[31mE     ./python_parameters/python_parameters_node.py:4:1: E302 expected 2 blank lines, found 1[0m
+[1.253s] [1m[31mE     ./python_parameters/python_parameters_node.py:25:1: E302 expected 2 blank lines, found 1[0m
+[1.253s] [1m[31mE     ./python_parameters/python_parameters_node.py:30:1: E305 expected 2 blank lines after class or function definition, found 1[0m
+[1.253s] [1m[31mE     ./python_parameters/python_parameters_node.py:31:11: W292 no newline at end of file[0m
+[1.253s] [1m[31mE   assert 1 == 0[0m
+[1.253s] ----------------------------- Captured stdout call -----------------------------
+[1.253s] 
+[1.253s] ./python_parameters/python_parameters_node.py:4:1: E302 expected 2 blank lines, found 1
+[1.253s] class MinimalParam(rclpy.node.Node):
+[1.253s] ^
+[1.253s] 
+[1.253s] ./python_parameters/python_parameters_node.py:25:1: E302 expected 2 blank lines, found 1
+[1.253s] def main():
+[1.253s] ^
+[1.253s] 
+[1.253s] ./python_parameters/python_parameters_node.py:30:1: E305 expected 2 blank lines after class or function definition, found 1
+[1.253s] if __name__ == '__main__':
+[1.253s] ^
+[1.253s] 
+[1.253s] ./python_parameters/python_parameters_node.py:31:11: W292 no newline at end of file
+[1.253s]     main()          ^
+[1.253s] 
+[1.253s] 2     E302 expected 2 blank lines, found 1
+[1.253s] 1     E305 expected 2 blank lines after class or function definition, found 1
+[1.253s] 1     W292 no newline at end of file
+[1.253s] 
+[1.253s] 6 files checked
+[1.254s] 4 errors
+[1.254s] 
+[1.254s] 'E'-type errors: 3
+[1.254s] 'W'-type errors: 1
+[1.254s] 
+[1.254s] Checked files:
+[1.254s] 
+[1.254s] * ./setup.py
+[1.254s] * ./test/test_copyright.py
+[1.254s] * ./test/test_flake8.py
+[1.254s] * ./test/test_pep257.py
+[1.254s] * ./python_parameters/python_parameters_node.py
+[1.254s] * ./python_parameters/__init__.py
+[1.254s] ----------------------------- Captured stderr call -----------------------------
+[1.254s] option --max-complexity: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future
+[1.254s] [33m=============================== warnings summary ===============================[0m
+[1.254s] test/test_flake8.py::test_flake8
+[1.254s] test/test_flake8.py::test_flake8
+[1.254s]   Warning: SelectableGroups dict interface is deprecated. Use select.
+[1.254s] 
+[1.254s] -- Docs: https://docs.pytest.org/en/stable/warnings.html
+[1.254s] -- generated xml file: /home/amir/ros2_ws/build/python_parameters/pytest.xml ---
+[1.254s] =========================== short test summary info ============================
+[1.254s] FAILED test/test_flake8.py::test_flake8 - AssertionError: Found 4 code style ...
+[1.254s] [31m============== [31m[1m1 failed[0m, [32m1 passed[0m, [33m1 skipped[0m, [33m2 warnings[0m[31m in 0.15s[0m[31m ==============[0m
+[1.298s] Invoked command in '/home/amir/ros2_ws/src/python_parameters' returned '1': AMENT_PREFIX_PATH=/home/amir/ros2_ws/install/python_parameters:${AMENT_PREFIX_PATH} CONDA_PROMPT_MODIFIER=(base) PYTEST_ADDOPTS=--tb=short --junit-xml=/home/amir/ros2_ws/build/python_parameters/pytest.xml --junit-prefix=python_parameters -o cache_dir=/home/amir/ros2_ws/build/python_parameters/.pytest_cache PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/amir/ros2_ws/install/python_parameters/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -m pytest

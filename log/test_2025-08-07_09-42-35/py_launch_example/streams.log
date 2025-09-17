@@ -1,0 +1,58 @@
+[0.463s] Invoking command in '/home/amir/ros2_ws/src/py_launch_example': AMENT_PREFIX_PATH=/home/amir/ros2_ws/install/py_launch_example:${AMENT_PREFIX_PATH} CONDA_PROMPT_MODIFIER=(base) PYTEST_ADDOPTS=--tb=short --junit-xml=/home/amir/ros2_ws/build/py_launch_example/pytest.xml --junit-prefix=py_launch_example -o cache_dir=/home/amir/ros2_ws/build/py_launch_example/.pytest_cache PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/amir/ros2_ws/install/py_launch_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -m pytest
+[0.775s] [1m============================= test session starts ==============================[0m
+[0.775s] platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0
+[0.775s] cachedir: /home/amir/ros2_ws/build/py_launch_example/.pytest_cache
+[0.775s] rootdir: /home/amir/ros2_ws/src/py_launch_example
+[0.775s] plugins: ament-lint-0.12.14, ament-copyright-0.12.14, ament-pep257-0.12.14, launch-testing-ros-0.19.10, launch-testing-1.0.10, ament-xmllint-0.12.14, ament-flake8-0.12.14, cov-3.0.0, colcon-core-0.20.0
+[0.775s] [1mcollecting ... [0m[1m
+[0.776s] collected 3 items                                                              [0m
+[0.776s] 
+[0.776s] test/test_copyright.py [33ms[0m[32m                                                 [ 33%][0m
+[0.776s] test/test_flake8.py [31mF[0m[31m                                                    [ 66%][0m
+[0.776s] test/test_pep257.py [32m.[0m[31m                                                    [100%][0m
+[0.776s] 
+[0.776s] =================================== FAILURES ===================================
+[0.776s] [31m[1m_________________________________ test_flake8 __________________________________[0m
+[0.776s] [1m[31mtest/test_flake8.py[0m:23: in test_flake8
+[0.794s]     [94massert[39;49;00m rc == [94m0[39;49;00m, \
+[0.794s] [1m[31mE   AssertionError: Found 2 code style errors / warnings:[0m
+[0.794s] [1m[31mE     ./my_script_launch.py:11:7: W292 no newline at end of file[0m
+[0.794s] [1m[31mE     ./launch/my_script_launch.py:11:7: W292 no newline at end of file[0m
+[0.794s] [1m[31mE   assert 1 == 0[0m
+[0.794s] ----------------------------- Captured stdout call -----------------------------
+[0.794s] 
+[0.795s] ./my_script_launch.py:11:7: W292 no newline at end of file
+[0.795s]     ])      ^
+[0.795s] 
+[0.795s] ./launch/my_script_launch.py:11:7: W292 no newline at end of file
+[0.795s]     ])      ^
+[0.795s] 
+[0.795s] 2     W292 no newline at end of file
+[0.795s] 
+[0.795s] 7 files checked
+[0.795s] 2 errors
+[0.795s] 
+[0.795s] 'W'-type errors: 2
+[0.795s] 
+[0.795s] Checked files:
+[0.795s] 
+[0.795s] * ./setup.py
+[0.796s] * ./my_script_launch.py
+[0.796s] * ./py_launch_example/__init__.py
+[0.796s] * ./test/test_copyright.py
+[0.796s] * ./test/test_flake8.py
+[0.796s] * ./test/test_pep257.py
+[0.796s] * ./launch/my_script_launch.py
+[0.796s] ----------------------------- Captured stderr call -----------------------------
+[0.796s] option --max-complexity: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future
+[0.796s] [33m=============================== warnings summary ===============================[0m
+[0.796s] test/test_flake8.py::test_flake8
+[0.796s] test/test_flake8.py::test_flake8
+[0.796s]   Warning: SelectableGroups dict interface is deprecated. Use select.
+[0.796s] 
+[0.796s] -- Docs: https://docs.pytest.org/en/stable/warnings.html
+[0.796s] -- generated xml file: /home/amir/ros2_ws/build/py_launch_example/pytest.xml ---
+[0.796s] =========================== short test summary info ============================
+[0.797s] FAILED test/test_flake8.py::test_flake8 - AssertionError: Found 2 code style ...
+[0.797s] [31m============== [31m[1m1 failed[0m, [32m1 passed[0m, [33m1 skipped[0m, [33m2 warnings[0m[31m in 0.15s[0m[31m ==============[0m
+[0.932s] Invoked command in '/home/amir/ros2_ws/src/py_launch_example' returned '1': AMENT_PREFIX_PATH=/home/amir/ros2_ws/install/py_launch_example:${AMENT_PREFIX_PATH} CONDA_PROMPT_MODIFIER=(base) PYTEST_ADDOPTS=--tb=short --junit-xml=/home/amir/ros2_ws/build/py_launch_example/pytest.xml --junit-prefix=py_launch_example -o cache_dir=/home/amir/ros2_ws/build/py_launch_example/.pytest_cache PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/amir/ros2_ws/install/py_launch_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -m pytest

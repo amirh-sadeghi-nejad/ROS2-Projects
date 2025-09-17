@@ -1,0 +1,37 @@
+[0.964s] Invoking command in '/home/amir/ros2_ws/build/python_parameters': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/amir/ros2_ws/build/python_parameters/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/amir/ros2_ws/install/python_parameters/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/amir/ros2_ws/build/python_parameters/build
+[1.161s] running develop
+[1.274s] Removing /home/amir/ros2_ws/install/python_parameters/lib/python3.10/site-packages/python-parameters.egg-link (link to .)
+[1.299s] Invoked command in '/home/amir/ros2_ws/build/python_parameters' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/amir/ros2_ws/build/python_parameters/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/amir/ros2_ws/install/python_parameters/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/amir/ros2_ws/build/python_parameters/build
+[1.300s] Invoking command in '/home/amir/ros2_ws/src/python_parameters': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/amir/ros2_ws/build/python_parameters/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/amir/ros2_ws/install/python_parameters/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/python_parameters build --build-base /home/amir/ros2_ws/build/python_parameters/build install --record /home/amir/ros2_ws/build/python_parameters/install.log --single-version-externally-managed install_data --force
+[1.500s] running egg_info
+[1.500s] writing ../../build/python_parameters/python_parameters.egg-info/PKG-INFO
+[1.501s] writing dependency_links to ../../build/python_parameters/python_parameters.egg-info/dependency_links.txt
+[1.501s] writing entry points to ../../build/python_parameters/python_parameters.egg-info/entry_points.txt
+[1.501s] writing requirements to ../../build/python_parameters/python_parameters.egg-info/requires.txt
+[1.501s] writing top-level names to ../../build/python_parameters/python_parameters.egg-info/top_level.txt
+[1.502s] reading manifest file '../../build/python_parameters/python_parameters.egg-info/SOURCES.txt'
+[1.502s] adding license file 'LICENSE'
+[1.503s] writing manifest file '../../build/python_parameters/python_parameters.egg-info/SOURCES.txt'
+[1.503s] running build
+[1.503s] running build_py
+[1.503s] creating /home/amir/ros2_ws/build/python_parameters/build
+[1.503s] creating /home/amir/ros2_ws/build/python_parameters/build/lib
+[1.503s] creating /home/amir/ros2_ws/build/python_parameters/build/lib/python_parameters
+[1.503s] copying python_parameters/python_parameters_node.py -> /home/amir/ros2_ws/build/python_parameters/build/lib/python_parameters
+[1.503s] copying python_parameters/__init__.py -> /home/amir/ros2_ws/build/python_parameters/build/lib/python_parameters
+[1.503s] running install
+[1.504s] running install_lib
+[1.504s] creating /home/amir/ros2_ws/install/python_parameters/lib/python3.10/site-packages/python_parameters
+[1.504s] copying /home/amir/ros2_ws/build/python_parameters/build/lib/python_parameters/python_parameters_node.py -> /home/amir/ros2_ws/install/python_parameters/lib/python3.10/site-packages/python_parameters
+[1.504s] copying /home/amir/ros2_ws/build/python_parameters/build/lib/python_parameters/__init__.py -> /home/amir/ros2_ws/install/python_parameters/lib/python3.10/site-packages/python_parameters
+[1.505s] byte-compiling /home/amir/ros2_ws/install/python_parameters/lib/python3.10/site-packages/python_parameters/python_parameters_node.py to python_parameters_node.cpython-310.pyc
+[1.505s] byte-compiling /home/amir/ros2_ws/install/python_parameters/lib/python3.10/site-packages/python_parameters/__init__.py to __init__.cpython-310.pyc
+[1.505s] running install_data
+[1.505s] copying resource/python_parameters -> /home/amir/ros2_ws/install/python_parameters/share/ament_index/resource_index/packages
+[1.505s] copying package.xml -> /home/amir/ros2_ws/install/python_parameters/share/python_parameters
+[1.505s] running install_egg_info
+[1.506s] Copying ../../build/python_parameters/python_parameters.egg-info to /home/amir/ros2_ws/install/python_parameters/lib/python3.10/site-packages/python_parameters-0.0.0-py3.10.egg-info
+[1.507s] running install_scripts
+[1.525s] Installing minimal_param_node script to /home/amir/ros2_ws/install/python_parameters/lib/python_parameters
+[1.526s] writing list of installed files to '/home/amir/ros2_ws/build/python_parameters/install.log'
+[1.545s] Invoked command in '/home/amir/ros2_ws/src/python_parameters' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/amir/ros2_ws/build/python_parameters/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/amir/ros2_ws/install/python_parameters/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/python_parameters build --build-base /home/amir/ros2_ws/build/python_parameters/build install --record /home/amir/ros2_ws/build/python_parameters/install.log --single-version-externally-managed install_data --force

@@ -1,0 +1,29 @@
+[0.851s] Invoking command in '/home/amir/ros2_ws/src/py_launch_example': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/amir/ros2_ws/build/py_launch_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/amir/ros2_ws/install/py_launch_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_launch_example build --build-base /home/amir/ros2_ws/build/py_launch_example/build install --record /home/amir/ros2_ws/build/py_launch_example/install.log --single-version-externally-managed install_data
+[0.989s] running egg_info
+[0.989s] writing ../../build/py_launch_example/py_launch_example.egg-info/PKG-INFO
+[0.989s] writing dependency_links to ../../build/py_launch_example/py_launch_example.egg-info/dependency_links.txt
+[0.989s] writing entry points to ../../build/py_launch_example/py_launch_example.egg-info/entry_points.txt
+[0.989s] writing requirements to ../../build/py_launch_example/py_launch_example.egg-info/requires.txt
+[0.989s] writing top-level names to ../../build/py_launch_example/py_launch_example.egg-info/top_level.txt
+[0.990s] reading manifest file '../../build/py_launch_example/py_launch_example.egg-info/SOURCES.txt'
+[0.990s] adding license file 'LICENSE'
+[0.991s] writing manifest file '../../build/py_launch_example/py_launch_example.egg-info/SOURCES.txt'
+[0.991s] running build
+[0.991s] running build_py
+[0.991s] copying py_launch_example/__init__.py -> /home/amir/ros2_ws/build/py_launch_example/build/lib/py_launch_example
+[0.991s] copying py_launch_example/my_script_launch.py -> /home/amir/ros2_ws/build/py_launch_example/build/lib/py_launch_example
+[0.992s] running install
+[0.992s] running install_lib
+[0.992s] copying /home/amir/ros2_ws/build/py_launch_example/build/lib/py_launch_example/__init__.py -> /home/amir/ros2_ws/install/py_launch_example/lib/python3.10/site-packages/py_launch_example
+[0.992s] copying /home/amir/ros2_ws/build/py_launch_example/build/lib/py_launch_example/my_script_launch.py -> /home/amir/ros2_ws/install/py_launch_example/lib/python3.10/site-packages/py_launch_example
+[0.993s] byte-compiling /home/amir/ros2_ws/install/py_launch_example/lib/python3.10/site-packages/py_launch_example/__init__.py to __init__.cpython-310.pyc
+[0.993s] byte-compiling /home/amir/ros2_ws/install/py_launch_example/lib/python3.10/site-packages/py_launch_example/my_script_launch.py to my_script_launch.cpython-310.pyc
+[0.993s] running install_data
+[0.993s] copying resource/py_launch_example -> /home/amir/ros2_ws/install/py_launch_example/share/ament_index/resource_index/packages
+[0.994s] copying package.xml -> /home/amir/ros2_ws/install/py_launch_example/share/py_launch_example
+[0.994s] running install_egg_info
+[0.995s] removing '/home/amir/ros2_ws/install/py_launch_example/lib/python3.10/site-packages/py_launch_example-0.0.0-py3.10.egg-info' (and everything under it)
+[0.995s] Copying ../../build/py_launch_example/py_launch_example.egg-info to /home/amir/ros2_ws/install/py_launch_example/lib/python3.10/site-packages/py_launch_example-0.0.0-py3.10.egg-info
+[0.996s] running install_scripts
+[1.008s] writing list of installed files to '/home/amir/ros2_ws/build/py_launch_example/install.log'
+[1.026s] Invoked command in '/home/amir/ros2_ws/src/py_launch_example' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/amir/ros2_ws/build/py_launch_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/amir/ros2_ws/install/py_launch_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_launch_example build --build-base /home/amir/ros2_ws/build/py_launch_example/build install --record /home/amir/ros2_ws/build/py_launch_example/install.log --single-version-externally-managed install_data

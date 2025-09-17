@@ -1,0 +1,4 @@
+lint_cmake 1 0.113504
+xmllint 0 0
+---
+xmllint

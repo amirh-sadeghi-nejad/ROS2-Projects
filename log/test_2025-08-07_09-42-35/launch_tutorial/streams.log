@@ -1,0 +1,73 @@
+[0.160s] Invoking command in '/home/amir/ros2_ws/src/launch_tutorial': AMENT_PREFIX_PATH=/home/amir/ros2_ws/install/launch_tutorial:${AMENT_PREFIX_PATH} CONDA_PROMPT_MODIFIER=(base) PYTEST_ADDOPTS=--tb=short --junit-xml=/home/amir/ros2_ws/build/launch_tutorial/pytest.xml --junit-prefix=launch_tutorial -o cache_dir=/home/amir/ros2_ws/build/launch_tutorial/.pytest_cache PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/amir/ros2_ws/install/launch_tutorial/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -m pytest
+[0.769s] [33m=============================== warnings summary ===============================[0m
+[0.769s] test/test_flake8.py::test_flake8
+[0.769s] test/test_flake8.py::test_flake8
+[0.769s]   Warning: SelectableGroups dict interface is deprecated. Use select.
+[0.769s] 
+[0.769s] -- Docs: https://docs.pytest.org/en/stable/warnings.html
+[0.769s] [1m============================= test session starts ==============================[0m
+[0.769s] platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0
+[0.769s] cachedir: /home/amir/ros2_ws/build/launch_tutorial/.pytest_cache
+[0.769s] rootdir: /home/amir/ros2_ws/src/launch_tutorial
+[0.770s] plugins: ament-lint-0.12.14, ament-copyright-0.12.14, ament-pep257-0.12.14, launch-testing-ros-0.19.10, launch-testing-1.0.10, ament-xmllint-0.12.14, ament-flake8-0.12.14, cov-3.0.0, colcon-core-0.20.0
+[0.770s] [1mcollecting ... [0m[1m
+[0.770s] collected 3 items                                                              [0m
+[0.770s] 
+[0.770s] test/test_copyright.py [33ms[0m[32m                                                 [ 33%][0m
+[0.770s] test/test_flake8.py [31mF[0m[31m                                                    [ 66%][0m
+[0.770s] test/test_pep257.py [32m.[0m[31m                                                    [100%][0m
+[0.770s] 
+[0.770s] =================================== FAILURES ===================================
+[0.770s] [31m[1m_________________________________ test_flake8 __________________________________[0m
+[0.770s] [1m[31mtest/test_flake8.py[0m:23: in test_flake8
+[0.770s]     [94massert[39;49;00m rc == [94m0[39;49;00m, \
+[0.770s] [1m[31mE   AssertionError: Found 5 code style errors / warnings:[0m
+[0.770s] [1m[31mE     ./launch/launch_turtlesim.launch.py:29:7: W292 no newline at end of file[0m
+[0.770s] [1m[31mE     ./launch/example_substitutions.launch.py:73:7: W292 no newline at end of file[0m
+[0.770s] [1m[31mE     ./launch/example_main.launch.py:25:7: W292 no newline at end of file[0m
+[0.770s] [1m[31mE     ./launch/turtlesim_world_1.launch.py:22:7: W292 no newline at end of file[0m
+[0.770s] [1m[31mE     ./launch/turtlesim_world_2.launch.py:18:7: W292 no newline at end of file[0m
+[0.770s] [1m[31mE   assert 1 == 0[0m
+[0.770s] ----------------------------- Captured stdout call -----------------------------
+[0.770s] 
+[0.770s] ./launch/launch_turtlesim.launch.py:29:7: W292 no newline at end of file
+[0.770s]     ])      ^
+[0.770s] 
+[0.770s] ./launch/example_substitutions.launch.py:73:7: W292 no newline at end of file
+[0.771s]     ])      ^
+[0.771s] 
+[0.771s] ./launch/example_main.launch.py:25:7: W292 no newline at end of file
+[0.771s]     ])      ^
+[0.771s] 
+[0.772s] ./launch/turtlesim_world_1.launch.py:22:7: W292 no newline at end of file
+[0.772s]     ])      ^
+[0.772s] 
+[0.772s] ./launch/turtlesim_world_2.launch.py:18:7: W292 no newline at end of file
+[0.772s]     ])      ^
+[0.772s] 
+[0.772s] 5     W292 no newline at end of file
+[0.772s] 
+[0.772s] 10 files checked
+[0.772s] 5 errors
+[0.772s] 
+[0.772s] 'W'-type errors: 5
+[0.772s] 
+[0.772s] Checked files:
+[0.772s] 
+[0.772s] * ./setup.py
+[0.772s] * ./test/test_copyright.py
+[0.772s] * ./test/test_flake8.py
+[0.772s] * ./test/test_pep257.py
+[0.772s] * ./launch_tutorial/__init__.py
+[0.772s] * ./launch/launch_turtlesim.launch.py
+[0.772s] * ./launch/example_substitutions.launch.py
+[0.772s] * ./launch/example_main.launch.py
+[0.772s] * ./launch/turtlesim_world_1.launch.py
+[0.772s] * ./launch/turtlesim_world_2.launch.py
+[0.772s] ----------------------------- Captured stderr call -----------------------------
+[0.773s] option --max-complexity: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future
+[0.773s] --- generated xml file: /home/amir/ros2_ws/build/launch_tutorial/pytest.xml ----
+[0.773s] =========================== short test summary info ============================
+[0.773s] FAILED test/test_flake8.py::test_flake8 - AssertionError: Found 5 code style ...
+[0.773s] [31m============== [31m[1m1 failed[0m, [32m1 passed[0m, [33m1 skipped[0m, [33m2 warnings[0m[31m in 0.18s[0m[31m ==============[0m
+[0.781s] Invoked command in '/home/amir/ros2_ws/src/launch_tutorial' returned '1': AMENT_PREFIX_PATH=/home/amir/ros2_ws/install/launch_tutorial:${AMENT_PREFIX_PATH} CONDA_PROMPT_MODIFIER=(base) PYTEST_ADDOPTS=--tb=short --junit-xml=/home/amir/ros2_ws/build/launch_tutorial/pytest.xml --junit-prefix=launch_tutorial -o cache_dir=/home/amir/ros2_ws/build/launch_tutorial/.pytest_cache PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/amir/ros2_ws/install/launch_tutorial/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -m pytest
